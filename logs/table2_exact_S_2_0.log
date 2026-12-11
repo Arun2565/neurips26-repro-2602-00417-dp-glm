@@ -1,0 +1,174 @@
+Calculating kappa...
+
+  0%|          | 0/5000 [00:00<?, ?it/s]
+100%|██████████| 5000/5000 [00:00<00:00, 160179.64it/s]
+Calculating kappa star...
+
+  0%|          | 0/5000 [00:00<?, ?it/s]
+100%|██████████| 5000/5000 [00:00<00:00, 224871.54it/s]
+[table2_exact S=2.0] Env built in 2.87s | kappa=18.393670 | kappa_star=2.506628 | theta=[0.29541604468681204, 1.826590842427558, 0.7591411297653313]
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+./src/upstream/glmbanditexp/utils/utils.py:373: RuntimeWarning: divide by zero encountered in log
+  return - np.sum(Y * np.log(probit(np.dot(X, theta))) + (1 - Y) * np.log(1 - probit(np.dot(X, theta)))) + lmbda * np.sum(np.square(theta))
+./src/upstream/glmbanditexp/utils/utils.py:373: RuntimeWarning: invalid value encountered in multiply
+  return - np.sum(Y * np.log(probit(np.dot(X, theta))) + (1 - Y) * np.log(1 - probit(np.dot(X, theta)))) + lmbda * np.sum(np.square(theta))
+Counter 2 switching at 240 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.338477947750977, Max logdet prev H: 18.185075685593258 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.847338212510508, Max logdet prev H: 17.20224028327023 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.422027460569858, Max logdet prev H: 17.2059283198768 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 1/10 (394.1s): RS-GLinUCB=101.85 | GLM-UCB (Filippi et al. 2010)=1403.04 | GLOC (Jun et al. 2017)=393.09 | Private-GLM (ε=4)=672.81 | Private-GLM (ε=6)=530.33 | Private-GLM (ε=8)=427.34
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 98 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.318721171015248, Max logdet prev H: 18.24793095581039 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.755028627278882, Max logdet prev H: 17.157150806193457 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.448526484013506, Max logdet prev H: 17.221661934677137 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 2/10 (358.0s): RS-GLinUCB=380.91 | GLM-UCB (Filippi et al. 2010)=1400.81 | GLOC (Jun et al. 2017)=380.71 | Private-GLM (ε=4)=680.00 | Private-GLM (ε=6)=483.66 | Private-GLM (ε=8)=413.75
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 27 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.248528037381906, Max logdet prev H: 17.739473912320985 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 2 epsilon 4 delta 0.02
+Max logdet curr H: 17.799058584211643, Max logdet prev H: 17.23056798488453 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.50971771144226, Max logdet prev H: 17.337721731799828 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 3/10 (325.0s): RS-GLinUCB=383.80 | GLM-UCB (Filippi et al. 2010)=1395.47 | GLOC (Jun et al. 2017)=393.02 | Private-GLM (ε=4)=651.25 | Private-GLM (ε=6)=543.38 | Private-GLM (ε=8)=466.99
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 16 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.30911781660531, Max logdet prev H: 18.08538128368166 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.752363037372664, Max logdet prev H: 17.32603812339385 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.50416206913477, Max logdet prev H: 17.466055610982085 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 4/10 (460.0s): RS-GLinUCB=257.35 | GLM-UCB (Filippi et al. 2010)=1393.55 | GLOC (Jun et al. 2017)=391.50 | Private-GLM (ε=4)=703.62 | Private-GLM (ε=6)=571.16 | Private-GLM (ε=8)=444.87
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 901 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.329765628052385, Max logdet prev H: 18.220987977745388 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.719367407557208, Max logdet prev H: 17.399097718728534 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.437843487599984, Max logdet prev H: 17.329222085364997 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 5/10 (376.3s): RS-GLinUCB=80.41 | GLM-UCB (Filippi et al. 2010)=1390.63 | GLOC (Jun et al. 2017)=375.78 | Private-GLM (ε=4)=685.90 | Private-GLM (ε=6)=524.57 | Private-GLM (ε=8)=457.50
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 817 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.30646792934961, Max logdet prev H: 18.240709734343508 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.781694790785753, Max logdet prev H: 17.318952089752727 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.49058317521127, Max logdet prev H: 17.18900876483073 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 6/10 (467.2s): RS-GLinUCB=53.49 | GLM-UCB (Filippi et al. 2010)=1403.23 | GLOC (Jun et al. 2017)=378.00 | Private-GLM (ε=4)=680.20 | Private-GLM (ε=6)=486.24 | Private-GLM (ε=8)=419.64
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 15 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.286077511600414, Max logdet prev H: 18.11249827682067 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.790970241010665, Max logdet prev H: 17.28343566205705 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.432854743910255, Max logdet prev H: 17.27813117826159 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 7/10 (403.1s): RS-GLinUCB=521.18 | GLM-UCB (Filippi et al. 2010)=1398.59 | GLOC (Jun et al. 2017)=390.07 | Private-GLM (ε=4)=646.08 | Private-GLM (ε=6)=516.48 | Private-GLM (ε=8)=429.85
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 15 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.29947492754237, Max logdet prev H: 18.203315796921146 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.752763733164816, Max logdet prev H: 17.647350455226686 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 6 delta 0.02
+Max logdet curr H: 17.494086571728932, Max logdet prev H: 17.372749203039703 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 8/10 (446.4s): RS-GLinUCB=814.54 | GLM-UCB (Filippi et al. 2010)=1412.47 | GLOC (Jun et al. 2017)=397.21 | Private-GLM (ε=4)=672.14 | Private-GLM (ε=6)=437.20 | Private-GLM (ε=8)=416.78
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 16 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.340931105216946, Max logdet prev H: 18.300490237018952 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.768296904983593, Max logdet prev H: 17.24346293109979 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.45979079711042, Max logdet prev H: 17.147829240654065 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 9/10 (378.2s): RS-GLinUCB=257.35 | GLM-UCB (Filippi et al. 2010)=1403.16 | GLOC (Jun et al. 2017)=381.54 | Private-GLM (ε=4)=684.33 | Private-GLM (ε=6)=537.59 | Private-GLM (ε=8)=400.28
+Lambda is  0.5 for non-private glinucb
+Lambda: 232.80627249253132 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 8
+Lambda: 165.56581458016075 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Lambda: 131.94558562397546 private rs glinucb
+Count1 cutoff: 3, Count2 cutoff: 9
+Counter 2 switching at 817 for non-private RS-glinucb to 1
+Final counters for RS-GLinUCB: Counter 1 = 13, Counter 2 = 1
+Max logdet curr H: 18.298913558374903, Max logdet prev H: 18.229407405065327 epsilon 4 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 4 delta 0.02
+Max logdet curr H: 17.77447506118329, Max logdet prev H: 17.15397273701558 epsilon 6 delta 0.02
+Counter1 final: 0, Counter2 final: 3 epsilon 6 delta 0.02
+Max logdet curr H: 17.464902954172327, Max logdet prev H: 17.095709336071053 epsilon 8 delta 0.02
+Counter1 final: 0, Counter2 final: 4 epsilon 8 delta 0.02
+[table2_exact S=2.0] Trial 10/10 (314.6s): RS-GLinUCB=52.84 | GLM-UCB (Filippi et al. 2010)=1401.72 | GLOC (Jun et al. 2017)=365.90 | Private-GLM (ε=4)=663.28 | Private-GLM (ε=6)=535.20 | Private-GLM (ε=8)=378.27
+[table2_exact S=2.0] Saved ./results/raw/table2_exact_probit_S_2_0.json (total 3923.0s)

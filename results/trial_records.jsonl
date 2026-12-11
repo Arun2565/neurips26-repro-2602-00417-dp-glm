@@ -1,0 +1,210 @@
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 1, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 2, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 3, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 4, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 5, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 6, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 7, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 8, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 9, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "Uniform-Random", "trial": 10, "cumulative_regret": 2144.28}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 1, "cumulative_regret": 1403.041282}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 2, "cumulative_regret": 1400.811086}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 3, "cumulative_regret": 1395.46646}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 4, "cumulative_regret": 1393.554626}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 5, "cumulative_regret": 1390.634346}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 6, "cumulative_regret": 1403.233347}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 7, "cumulative_regret": 1398.590963}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 8, "cumulative_regret": 1412.470374}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 9, "cumulative_regret": 1403.16487}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLM-UCB", "trial": 10, "cumulative_regret": 1401.721128}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 1, "cumulative_regret": 393.090623}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 2, "cumulative_regret": 380.714966}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 3, "cumulative_regret": 393.019361}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 4, "cumulative_regret": 391.496763}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 5, "cumulative_regret": 375.783911}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 6, "cumulative_regret": 377.99962}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 7, "cumulative_regret": 390.072287}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 8, "cumulative_regret": 397.210939}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 9, "cumulative_regret": 381.542285}
+{"setting": "S=2.0_kappa=18.39", "arm": "GLOC", "trial": 10, "cumulative_regret": 365.899783}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 1, "cumulative_regret": 672.813164}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 2, "cumulative_regret": 680.002774}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 3, "cumulative_regret": 651.25059}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 4, "cumulative_regret": 703.620979}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 5, "cumulative_regret": 685.896306}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 6, "cumulative_regret": 680.197462}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 7, "cumulative_regret": 646.075029}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 8, "cumulative_regret": 672.13684}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 9, "cumulative_regret": 684.3322}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=4)", "trial": 10, "cumulative_regret": 663.282938}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 1, "cumulative_regret": 530.325939}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 2, "cumulative_regret": 483.662798}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 3, "cumulative_regret": 543.384741}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 4, "cumulative_regret": 571.162839}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 5, "cumulative_regret": 524.56661}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 6, "cumulative_regret": 486.235448}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 7, "cumulative_regret": 516.476161}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 8, "cumulative_regret": 437.204933}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 9, "cumulative_regret": 537.588012}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=6)", "trial": 10, "cumulative_regret": 535.203479}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 1, "cumulative_regret": 427.341363}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 2, "cumulative_regret": 413.747332}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 3, "cumulative_regret": 466.991051}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 4, "cumulative_regret": 444.868871}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 5, "cumulative_regret": 457.503355}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 6, "cumulative_regret": 419.641199}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 7, "cumulative_regret": 429.853434}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 8, "cumulative_regret": 416.775566}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 9, "cumulative_regret": 400.282335}
+{"setting": "S=2.0_kappa=18.39", "arm": "Private-GLM (\u03b5=8)", "trial": 10, "cumulative_regret": 378.272876}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 1, "cumulative_regret": 101.854073}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 2, "cumulative_regret": 380.908996}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 3, "cumulative_regret": 383.79702}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 4, "cumulative_regret": 257.348551}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 5, "cumulative_regret": 80.40863}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 6, "cumulative_regret": 53.485438}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 7, "cumulative_regret": 521.183897}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 8, "cumulative_regret": 814.539096}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 9, "cumulative_regret": 257.348551}
+{"setting": "S=2.0_kappa=18.39", "arm": "RS-GLinUCB", "trial": 10, "cumulative_regret": 52.843168}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 1, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 2, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 3, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 4, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 5, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 6, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 7, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 8, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 9, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "Uniform-Random", "trial": 10, "cumulative_regret": 2317.92}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 1, "cumulative_regret": 1951.932602}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 2, "cumulative_regret": 1943.20014}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 3, "cumulative_regret": 1937.782695}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 4, "cumulative_regret": 1943.770236}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 5, "cumulative_regret": 1939.329598}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 6, "cumulative_regret": 1943.550563}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 7, "cumulative_regret": 1940.983496}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 8, "cumulative_regret": 1946.985901}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 9, "cumulative_regret": 1951.113992}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLM-UCB", "trial": 10, "cumulative_regret": 1933.674894}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 1, "cumulative_regret": 637.294933}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 2, "cumulative_regret": 628.848041}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 3, "cumulative_regret": 642.575673}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 4, "cumulative_regret": 622.820796}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 5, "cumulative_regret": 622.007254}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 6, "cumulative_regret": 635.225312}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 7, "cumulative_regret": 650.685922}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 8, "cumulative_regret": 645.737664}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 9, "cumulative_regret": 625.942397}
+{"setting": "S=2.5_kappa=56.44", "arm": "GLOC", "trial": 10, "cumulative_regret": 604.840029}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 1, "cumulative_regret": 719.542055}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 2, "cumulative_regret": 727.777439}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 3, "cumulative_regret": 695.441414}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 4, "cumulative_regret": 753.193972}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 5, "cumulative_regret": 734.410588}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 6, "cumulative_regret": 729.189819}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 7, "cumulative_regret": 690.46995}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 8, "cumulative_regret": 718.707426}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 9, "cumulative_regret": 731.902497}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=4)", "trial": 10, "cumulative_regret": 709.793069}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 1, "cumulative_regret": 560.00936}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 2, "cumulative_regret": 510.593172}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 3, "cumulative_regret": 575.690999}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 4, "cumulative_regret": 605.656385}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 5, "cumulative_regret": 555.696819}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 6, "cumulative_regret": 514.972918}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 7, "cumulative_regret": 547.775279}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 8, "cumulative_regret": 462.846863}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 9, "cumulative_regret": 568.010067}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=6)", "trial": 10, "cumulative_regret": 568.429021}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 1, "cumulative_regret": 449.304869}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 2, "cumulative_regret": 431.56909}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 3, "cumulative_regret": 491.080356}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 4, "cumulative_regret": 466.064872}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 5, "cumulative_regret": 480.153073}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 6, "cumulative_regret": 441.356182}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 7, "cumulative_regret": 450.10309}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 8, "cumulative_regret": 434.678744}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 9, "cumulative_regret": 416.785923}
+{"setting": "S=2.5_kappa=56.44", "arm": "Private-GLM (\u03b5=8)", "trial": 10, "cumulative_regret": 391.599149}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 1, "cumulative_regret": 242.499487}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 2, "cumulative_regret": 182.997463}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 3, "cumulative_regret": 121.573311}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 4, "cumulative_regret": 91.658143}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 5, "cumulative_regret": 89.377694}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 6, "cumulative_regret": 171.752479}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 7, "cumulative_regret": 275.835781}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 8, "cumulative_regret": 214.629248}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 9, "cumulative_regret": 121.787664}
+{"setting": "S=2.5_kappa=56.44", "arm": "RS-GLinUCB", "trial": 10, "cumulative_regret": 191.859832}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 1, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 2, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 3, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 4, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 5, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 6, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 7, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 8, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 9, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "Uniform-Random", "trial": 10, "cumulative_regret": 2408.4}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 1, "cumulative_regret": 2323.209056}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 2, "cumulative_regret": 2322.491954}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 3, "cumulative_regret": 2321.432261}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 4, "cumulative_regret": 2319.927133}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 5, "cumulative_regret": 2319.540049}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 6, "cumulative_regret": 2326.847099}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 7, "cumulative_regret": 2327.028593}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 8, "cumulative_regret": 2324.561633}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 9, "cumulative_regret": 2316.716386}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLM-UCB", "trial": 10, "cumulative_regret": 2328.887596}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 1, "cumulative_regret": 1333.818446}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 2, "cumulative_regret": 1373.463007}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 3, "cumulative_regret": 1344.689153}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 4, "cumulative_regret": 1340.823273}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 5, "cumulative_regret": 1313.409392}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 6, "cumulative_regret": 1352.668012}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 7, "cumulative_regret": 1364.097361}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 8, "cumulative_regret": 1385.202606}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 9, "cumulative_regret": 1362.055767}
+{"setting": "S=3.0_kappa=222.15", "arm": "GLOC", "trial": 10, "cumulative_regret": 1295.631128}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 1, "cumulative_regret": 743.164434}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 2, "cumulative_regret": 750.607631}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 3, "cumulative_regret": 718.096804}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 4, "cumulative_regret": 776.801416}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 5, "cumulative_regret": 757.288354}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 6, "cumulative_regret": 753.403092}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 7, "cumulative_regret": 711.202513}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 8, "cumulative_regret": 741.926295}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 9, "cumulative_regret": 756.323967}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=4)", "trial": 10, "cumulative_regret": 731.65315}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 1, "cumulative_regret": 572.79574}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 2, "cumulative_regret": 521.242101}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 3, "cumulative_regret": 590.068907}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 4, "cumulative_regret": 620.510907}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 5, "cumulative_regret": 567.39101}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 6, "cumulative_regret": 525.495567}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 7, "cumulative_regret": 561.38056}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 8, "cumulative_regret": 466.914518}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 9, "cumulative_regret": 581.265592}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=6)", "trial": 10, "cumulative_regret": 583.306909}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 1, "cumulative_regret": 457.727503}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 2, "cumulative_regret": 435.924056}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 3, "cumulative_regret": 500.364755}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 4, "cumulative_regret": 473.371911}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 5, "cumulative_regret": 488.524248}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 6, "cumulative_regret": 449.532449}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 7, "cumulative_regret": 457.907305}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 8, "cumulative_regret": 440.75252}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 9, "cumulative_regret": 422.966072}
+{"setting": "S=3.0_kappa=222.15", "arm": "Private-GLM (\u03b5=8)", "trial": 10, "cumulative_regret": 398.917648}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 1, "cumulative_regret": 173.360382}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 2, "cumulative_regret": 201.460383}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 3, "cumulative_regret": 181.813182}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 4, "cumulative_regret": 170.665452}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 5, "cumulative_regret": 238.507169}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 6, "cumulative_regret": 157.536854}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 7, "cumulative_regret": 177.493483}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 8, "cumulative_regret": 234.015319}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 9, "cumulative_regret": 171.590908}
+{"setting": "S=3.0_kappa=222.15", "arm": "RS-GLinUCB", "trial": 10, "cumulative_regret": 165.404883}

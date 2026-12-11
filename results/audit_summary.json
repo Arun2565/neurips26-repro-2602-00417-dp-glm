@@ -1,0 +1,679 @@
+{
+  "warmup_collapse_zero_counter1_runs": 90,
+  "total_private_glm_runs": 90,
+  "growth_S2_to_S3": {
+    "GLM-UCB": {
+      "regret_S2_0": 1400.27,
+      "regret_S3_0": 2323.06,
+      "delta_regret": 922.8,
+      "pct_change": 65.9,
+      "ratio_S3_over_S2": 1.659
+    },
+    "GLOC": {
+      "regret_S2_0": 384.68,
+      "regret_S3_0": 1346.59,
+      "delta_regret": 961.9,
+      "pct_change": 250.05,
+      "ratio_S3_over_S2": 3.501
+    },
+    "Private-GLM (\u03b5=4)": {
+      "regret_S2_0": 673.96,
+      "regret_S3_0": 744.05,
+      "delta_regret": 70.09,
+      "pct_change": 10.4,
+      "ratio_S3_over_S2": 1.104
+    },
+    "Private-GLM (\u03b5=6)": {
+      "regret_S2_0": 516.58,
+      "regret_S3_0": 559.04,
+      "delta_regret": 42.46,
+      "pct_change": 8.22,
+      "ratio_S3_over_S2": 1.082
+    },
+    "Private-GLM (\u03b5=8)": {
+      "regret_S2_0": 425.53,
+      "regret_S3_0": 452.6,
+      "delta_regret": 27.07,
+      "pct_change": 6.36,
+      "ratio_S3_over_S2": 1.064
+    },
+    "RS-GLinUCB": {
+      "regret_S2_0": 290.37,
+      "regret_S3_0": 187.18,
+      "delta_regret": -103.19,
+      "pct_change": -35.54,
+      "ratio_S3_over_S2": 0.645
+    }
+  },
+  "falsification_checks": {
+    "criterion_1_private_stays_flat_vs_gloc": {
+      "private_eps8_pct_growth": 6.36,
+      "private_eps4_pct_growth": 10.4,
+      "gloc_pct_growth": 250.05,
+      "glm_ucb_pct_growth": 65.9,
+      "falsified": false
+    },
+    "criterion_2_kappa222_private_eps8_clearly_beats_gloc": {
+      "gloc_mean_std": [
+        1346.59,
+        27.27
+      ],
+      "private_eps8_mean_std": [
+        452.6,
+        30.27
+      ],
+      "gap_gloc_minus_private_eps8": 893.99,
+      "paired_t_stat": 69.29,
+      "paired_p_value": 1.3731668246431615e-13,
+      "trials_private_eps8_lower_than_gloc": 10,
+      "gap_gloc_minus_private_eps4": 602.54,
+      "paired_t_stat_eps4": 55.85,
+      "private_eps8_beats_glm_ucb_by": 1870.47,
+      "rs_glinucb_beats_private_eps8_by": 265.41,
+      "falsified": false
+    },
+    "exact_match_cells_within_0_01": 12,
+    "total_cells": 18,
+    "max_abs_diff_private_glm": 0.3,
+    "max_abs_diff_all_cells": 13.44
+  },
+  "upstream_stale_table_max_private_gap": 359.44,
+  "cells": {
+    "2.0": {
+      "kappa": 18.3937,
+      "kappa_star": 2.5066,
+      "algorithms": {
+        "Private-GLM (\u03b5=4)": {
+          "lmbda": 232.8063,
+          "inv_lmbda_upper_bound": 0.004295,
+          "warmup_threshold": 0.453054,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "count1_cutoff": 3,
+          "count2_cutoff": 8,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 2.9935
+        },
+        "Private-GLM (\u03b5=6)": {
+          "lmbda": 165.5658,
+          "inv_lmbda_upper_bound": 0.00604,
+          "warmup_threshold": 0.453054,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "count1_cutoff": 3,
+          "count2_cutoff": 9,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 2.7277
+        },
+        "Private-GLM (\u03b5=8)": {
+          "lmbda": 131.9456,
+          "inv_lmbda_upper_bound": 0.007579,
+          "warmup_threshold": 0.453054,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "count1_cutoff": 3,
+          "count2_cutoff": 9,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 2.996
+        },
+        "RS-GLinUCB": {
+          "lmbda": 0.5,
+          "warmup_threshold": 0.453054,
+          "counter1_per_trial": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13
+          ],
+          "counter2_per_trial": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "2.5": {
+      "kappa": 56.436,
+      "kappa_star": 2.5066,
+      "algorithms": {
+        "Private-GLM (\u03b5=4)": {
+          "lmbda": 232.8063,
+          "inv_lmbda_upper_bound": 0.004295,
+          "warmup_threshold": 0.094502,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "count1_cutoff": 16,
+          "count2_cutoff": 8,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 3.3138
+        },
+        "Private-GLM (\u03b5=6)": {
+          "lmbda": 165.5658,
+          "inv_lmbda_upper_bound": 0.00604,
+          "warmup_threshold": 0.094502,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "count1_cutoff": 16,
+          "count2_cutoff": 9,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 2.9291
+        },
+        "Private-GLM (\u03b5=8)": {
+          "lmbda": 131.9456,
+          "inv_lmbda_upper_bound": 0.007579,
+          "warmup_threshold": 0.094502,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "count1_cutoff": 16,
+          "count2_cutoff": 9,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 3.3384
+        },
+        "RS-GLinUCB": {
+          "lmbda": 0.5,
+          "warmup_threshold": 0.094502,
+          "counter1_per_trial": [
+            45,
+            45,
+            45,
+            45,
+            45,
+            45,
+            45,
+            45,
+            45,
+            45
+          ],
+          "counter2_per_trial": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "3.0": {
+      "kappa": 222.1475,
+      "kappa_star": 2.5066,
+      "algorithms": {
+        "Private-GLM (\u03b5=4)": {
+          "lmbda": 232.8063,
+          "inv_lmbda_upper_bound": 0.004295,
+          "warmup_threshold": 0.016672,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 3.5085
+        },
+        "Private-GLM (\u03b5=6)": {
+          "lmbda": 165.5658,
+          "inv_lmbda_upper_bound": 0.00604,
+          "warmup_threshold": 0.016672,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 3.0377
+        },
+        "Private-GLM (\u03b5=8)": {
+          "lmbda": 131.9456,
+          "inv_lmbda_upper_bound": 0.007579,
+          "warmup_threshold": 0.016672,
+          "counter1_per_trial": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "counter2_per_trial": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "theta_hat_w_norm_max": 0.0,
+          "theta_hat_tau_norm_mean": 3.5008
+        },
+        "RS-GLinUCB": {
+          "lmbda": 0.5,
+          "warmup_threshold": 0.016672,
+          "counter1_per_trial": [
+            204,
+            204,
+            204,
+            204,
+            204,
+            204,
+            204,
+            204,
+            204,
+            204
+          ],
+          "counter2_per_trial": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "rs_lmbda_control": {
+    "2.0": {
+      "kappa": 18.393669911451713,
+      "kappa_star": 2.506628274693636,
+      "lmbda_notebook": 31.084898755419616,
+      "private_eps4_diag": {
+        "lmbda": 232.80627249253132,
+        "inv_lmbda_upper_bound": 0.004295416911638758,
+        "warmup_threshold": 0.4530544134721633,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 3,
+        "count2_cutoff": 8
+      },
+      "private_eps6_diag": {
+        "lmbda": 165.56581458016075,
+        "inv_lmbda_upper_bound": 0.0060398941806663695,
+        "warmup_threshold": 0.4530544134721633,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 3,
+        "count2_cutoff": 9
+      },
+      "private_eps8_diag": {
+        "lmbda": 131.94558562397546,
+        "inv_lmbda_upper_bound": 0.007578881819129937,
+        "warmup_threshold": 0.4530544134721633,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 3,
+        "count2_cutoff": 9
+      },
+      "rs_lmbda_0.5_pinned": {
+        "mean": 301.19938632203264,
+        "std": 171.06196719441576,
+        "c1_mean": 13.0,
+        "c2_mean": 1.0,
+        "per_trial": [
+          49.42457445675857,
+          253.72576393968706,
+          490.83926076315953,
+          526.5729931199294,
+          217.97794871612746,
+          182.01316699768284,
+          81.20718222763311,
+          474.98969779891905,
+          402.2935898345548,
+          332.9496853658743
+        ]
+      },
+      "rs_lmbda_31.08_notebook": {
+        "mean": 840.2975541374328,
+        "std": 924.9476908272511,
+        "c1_mean": 0.0,
+        "c2_mean": 1.0,
+        "per_trial": [
+          2180.3662231140106,
+          253.55369671073817,
+          290.9490853690859,
+          240.8786255294197,
+          2180.3662231140106,
+          245.94755854070164,
+          2180.3662231140106,
+          254.04646451262732,
+          305.47204235618307,
+          271.02939901353983
+        ]
+      }
+    },
+    "2.5": {
+      "kappa": 56.43600574575187,
+      "kappa_star": 2.5066282747288677,
+      "lmbda_notebook": 31.084898755419616,
+      "private_eps4_diag": {
+        "lmbda": 232.80627248969603,
+        "inv_lmbda_upper_bound": 0.0042954169116910705,
+        "warmup_threshold": 0.09450231749851984,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 16,
+        "count2_cutoff": 8
+      },
+      "private_eps6_diag": {
+        "lmbda": 165.5658145782706,
+        "inv_lmbda_upper_bound": 0.006039894180735323,
+        "warmup_threshold": 0.09450231749851984,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 16,
+        "count2_cutoff": 9
+      },
+      "private_eps8_diag": {
+        "lmbda": 131.94558562255781,
+        "inv_lmbda_upper_bound": 0.007578881819211365,
+        "warmup_threshold": 0.09450231749851984,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 16,
+        "count2_cutoff": 9
+      },
+      "rs_lmbda_0.5_pinned": {
+        "mean": 171.79544724300177,
+        "std": 64.28091473052537,
+        "c1_mean": 45.0,
+        "c2_mean": 1.0,
+        "per_trial": [
+          75.01841879019862,
+          117.2995887523478,
+          121.2682151378698,
+          175.9090926231487,
+          234.4310817073076,
+          170.6612341998532,
+          245.04274576334126,
+          107.06515396856297,
+          217.55245451368089,
+          253.70648697370697
+        ]
+      },
+      "rs_lmbda_31.08_notebook": {
+        "mean": 197.66805367536617,
+        "std": 39.83400879656701,
+        "c1_mean": 0.0,
+        "c2_mean": 1.0,
+        "per_trial": [
+          153.36168350603785,
+          156.91753933020274,
+          171.05476153111306,
+          195.82828236472108,
+          145.00802362901558,
+          200.77367443708334,
+          224.67751668410622,
+          235.7930704985823,
+          237.0272314457629,
+          256.23875332703665
+        ]
+      }
+    },
+    "3.0": {
+      "kappa": 222.147513394731,
+      "kappa_star": 2.5066282747719297,
+      "lmbda_notebook": 31.084898755419616,
+      "private_eps4_diag": {
+        "lmbda": 232.80627248623063,
+        "inv_lmbda_upper_bound": 0.00429541691175501,
+        "warmup_threshold": 0.01667227171308752,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 95,
+        "count2_cutoff": 8
+      },
+      "private_eps6_diag": {
+        "lmbda": 165.56581457596025,
+        "inv_lmbda_upper_bound": 0.006039894180819605,
+        "warmup_threshold": 0.01667227171308752,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 95,
+        "count2_cutoff": 9
+      },
+      "private_eps8_diag": {
+        "lmbda": 131.9455856208251,
+        "inv_lmbda_upper_bound": 0.007578881819310891,
+        "warmup_threshold": 0.01667227171308752,
+        "can_warmup_trigger_at_t1": false,
+        "count1_cutoff": 95,
+        "count2_cutoff": 9
+      },
+      "rs_lmbda_0.5_pinned": {
+        "mean": 197.87153449885062,
+        "std": 34.80859386117752,
+        "c1_mean": 204.0,
+        "c2_mean": 1.0,
+        "per_trial": [
+          252.6957744881231,
+          161.57984595406273,
+          170.5871794978162,
+          255.37272415950343,
+          227.35263476559788,
+          169.9917677874457,
+          188.183268210796,
+          172.6554079695503,
+          194.37391004928136,
+          185.92283210632917
+        ]
+      },
+      "rs_lmbda_31.08_notebook": {
+        "mean": 99.77016763748051,
+        "std": 17.997955668848718,
+        "c1_mean": 94.0,
+        "c2_mean": 1.0,
+        "per_trial": [
+          96.06219296606719,
+          86.53352358579613,
+          88.32729246623363,
+          114.43666864891655,
+          93.53786609936908,
+          91.69857177131102,
+          145.5441739080251,
+          87.06358381953363,
+          99.10786340429112,
+          95.38993970526163
+        ]
+      }
+    }
+  }
+}

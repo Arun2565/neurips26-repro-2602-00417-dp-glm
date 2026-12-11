@@ -1,0 +1,111 @@
+{
+ "tool": "export_trace.py 0.8.6",
+ "exported_at": "2026-12-11T20:37:19+05:30",
+ "settings": {
+  "reasoning": false,
+  "subagents": true,
+  "max_chars": 20000,
+  "redact_words": 2
+ },
+ "redacted": {
+  "email": 30,
+  "home-path": 157,
+  "id": 53,
+  "identity": 44,
+  "word": 36
+ },
+ "session_hashes": {
+  "salt": "ece23057068ce626",
+  "hashes": [
+   "0734c911a18f210886f8",
+   "0fa4d99b3452e90c02e5",
+   "101d444a91122511201a",
+   "149a5e4795fefa60c79e",
+   "1a3829d5c9d03bf0f934",
+   "24681599c8aceef8c2bf",
+   "24903eb3543ddc9ced29",
+   "2c6e6bbd46a385485cf8",
+   "308b1bb41634870f5102",
+   "30ce92e2e83ed46d57e4",
+   "3a26a824e7341109f954",
+   "3b2262974484d55b31ab",
+   "3b2a665f0afca8f5e2cf",
+   "434d9124ace6636023bc",
+   "4dadacfc235666741770",
+   "4dccbfcaec426a3a1375",
+   "52cf5e22d1fdc47c41d7",
+   "54bebc7d8a07a3e1568e",
+   "5625d634dc53ef4302fa",
+   "57e214092d8eb45e1e28",
+   "58d5d044580a5014fb95",
+   "591b3b42e0a9be0dc3d0",
+   "613e450d616f4a11a1b0",
+   "63d6f78a3427b3a611d4",
+   "68884a0124b548cb11f2",
+   "6ce7d944ba24cf08ad05",
+   "7265e770e9a05d55c955",
+   "75d082306b4d9bfbcf7c",
+   "85792e8c7bcc6a3e7d40",
+   "8c83712c271143504294",
+   "9373da09926afead2543",
+   "96339e6b131e4164dd71",
+   "a01abd4c38064d2ad84c",
+   "bb158a8ec4c575472e13",
+   "bb4628c2c535fefa7079",
+   "bc73843d332e53dad7d3",
+   "bd70ed1a2e53fd632b67",
+   "c4e964d11a90e25c0d21",
+   "c71772d3e4cec756e844",
+   "c937ec58b138db7cb682",
+   "cd3fe9fa5b37196d70d9",
+   "d1038b07d57a41375500",
+   "d56d87ca33874b7864f1",
+   "d788532bf7930cab7be0",
+   "d8675d2a7ab330723530",
+   "d9b0a8e76da9bbdfe015",
+   "da229ca6b7ec066f69d7",
+   "dbe7196446a3326485b1",
+   "e103e14f7182883d3c45",
+   "e8c60b4c9b86ce9c7636",
+   "eba500219bb9d8bc63e0",
+   "ebefbb105d4eacffac11",
+   "f30a020ac992f468f918",
+   "f6eb16ed1119c69f7058",
+   "fa0547c6e1b58d41f555"
+  ]
+ },
+ "files": [
+  {
+   "file": "session.jsonl",
+   "events_read": 525,
+   "events_written": 374,
+   "first_event": "2026-12-11T12:39:45.961Z",
+   "last_event": "2026-12-11T15:07:01.433Z",
+   "user_messages_after_brief": 3,
+   "other_messages_after_brief": {
+    "notification": 15
+   },
+   "dropped": {
+    "event: agent_spec": 1,
+    "event: extension": 2,
+    "extension message": 2,
+    "event: tool_definitions": 1,
+    "the agent's notes between tool calls (kept only with --with-notes, your user's choice)": 81,
+    "tool output: private folder": 13,
+    "tool output: listing command": 2,
+    "event: work_summary": 46,
+    "tool output: a command that names a path outside the project": 33,
+    "tool output: file outside the project": 35,
+    "event: finish": 18,
+    "arguments of a file tool call whose output is withheld": 20,
+    "non-text part": 8
+   },
+   "settings": {
+    "reasoning": false,
+    "subagents": true,
+    "max_chars": 20000,
+    "redact_words": 2
+   }
+  }
+ ]
+}

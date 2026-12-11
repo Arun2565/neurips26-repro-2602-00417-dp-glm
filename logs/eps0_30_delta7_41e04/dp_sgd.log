@@ -1,0 +1,1347 @@
+2026-12-11 18:14:38,509 - INFO -   Feasible calibration: epochs=25, batch=847, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:14:38,509 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=847, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.01009687706566067, status=ok, epsilon_gap=0.0
+2026-12-11 18:14:38,509 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=847, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:14:38,509 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=847, initial_noise_scale=0.0101
+2026-12-11 18:14:38,517 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:14:38,517 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:14:38,517 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:14:38,517 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:14:38,517 - INFO -   - Steps: 25 → 12
+2026-12-11 18:14:38,517 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:14:38,517 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:14:41,933 - INFO -   Feasible calibration: epochs=25, batch=1519, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0056
+2026-12-11 18:14:41,933 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1519, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005630055875322309, status=ok, epsilon_gap=0.0
+2026-12-11 18:14:41,933 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1519, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0056
+2026-12-11 18:14:41,933 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1519, initial_noise_scale=0.0056
+2026-12-11 18:14:41,942 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:14:41,942 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:14:41,942 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:14:41,942 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:14:41,942 - INFO -   - Steps: 25 → 12
+2026-12-11 18:14:41,942 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:14:41,942 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:15:19,795 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.750458, sigma=66.5362, noise_scale=0.0065
+2026-12-11 18:15:19,795 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7504580432392818, sigma=66.53620137425142, noise_scale=0.006497675915454241, status=ok, epsilon_gap=0.0
+2026-12-11 18:15:19,795 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.750458, σ=66.5362, noise_scale=0.0065
+2026-12-11 18:15:19,795 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0065
+2026-12-11 18:15:36,095 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:15:36,095 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:15:36,096 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:15:36,096 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:15:36,096 - INFO -   - Steps: 25 → 12
+2026-12-11 18:15:36,096 - INFO -   - Final noise scale: 0.0065 → 0.0045
+2026-12-11 18:15:36,096 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:16:19,331 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.468543, sigma=58.6180, noise_scale=0.0057
+2026-12-11 18:16:19,331 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4685426675817891, sigma=58.617988202279314, noise_scale=0.00572441291037884, status=ok, epsilon_gap=0.0
+2026-12-11 18:16:19,331 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.468543, σ=58.6180, noise_scale=0.0057
+2026-12-11 18:16:19,331 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0057
+2026-12-11 18:16:36,292 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:16:36,292 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:16:36,292 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:16:36,292 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:16:36,292 - INFO -   - Steps: 50 → 76
+2026-12-11 18:16:36,292 - INFO -   - Final noise scale: 0.0057 → 0.0070
+2026-12-11 18:17:52,643 - INFO -   Feasible calibration: epochs=25, batch=947, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0090
+2026-12-11 18:17:52,644 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=947, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009030680965802099, status=ok, epsilon_gap=0.0
+2026-12-11 18:17:52,644 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=947, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0090
+2026-12-11 18:17:52,644 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=947, initial_noise_scale=0.0090
+2026-12-11 18:17:52,649 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:17:52,649 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:17:52,649 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:17:52,649 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:17:52,649 - INFO -   - Steps: 25 → 12
+2026-12-11 18:17:52,649 - INFO -   - Final noise scale: 0.0090 → 0.0063
+2026-12-11 18:17:52,649 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:19:37,997 - INFO -   Feasible calibration: epochs=25, batch=847, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:19:37,998 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=847, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.01009687706566067, status=ok, epsilon_gap=0.0
+2026-12-11 18:19:37,998 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=847, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:19:37,998 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=847, initial_noise_scale=0.0101
+2026-12-11 18:19:38,012 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:19:38,012 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:19:38,012 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:19:38,012 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:19:38,012 - INFO -   - Steps: 25 → 12
+2026-12-11 18:19:38,012 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:19:38,012 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:19:38,226 - INFO -   Feasible calibration: epochs=25, batch=847, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:19:38,226 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=847, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.01009687706566067, status=ok, epsilon_gap=0.0
+2026-12-11 18:19:38,226 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=847, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:19:38,226 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=847, initial_noise_scale=0.0101
+2026-12-11 18:19:38,239 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:19:38,239 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:19:38,239 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:19:38,239 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:19:38,239 - INFO -   - Steps: 25 → 12
+2026-12-11 18:19:38,239 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:19:38,239 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:19:38,850 - INFO -   Feasible calibration: epochs=25, batch=847, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:19:38,850 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=847, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.01009687706566067, status=ok, epsilon_gap=0.0
+2026-12-11 18:19:38,850 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=847, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:19:38,850 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=847, initial_noise_scale=0.0101
+2026-12-11 18:19:38,866 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:19:38,866 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:19:38,867 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:19:38,867 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:19:38,867 - INFO -   - Steps: 25 → 12
+2026-12-11 18:19:38,867 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:19:38,867 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:19:46,823 - INFO -   Feasible calibration: epochs=25, batch=1519, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0056
+2026-12-11 18:19:46,823 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1519, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005630055875322309, status=ok, epsilon_gap=0.0
+2026-12-11 18:19:46,823 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1519, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0056
+2026-12-11 18:19:46,823 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1519, initial_noise_scale=0.0056
+2026-12-11 18:19:46,837 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:19:46,837 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:19:46,837 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:19:46,837 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:19:46,837 - INFO -   - Steps: 25 → 12
+2026-12-11 18:19:46,837 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:19:46,837 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:19:46,946 - INFO -   Feasible calibration: epochs=25, batch=1519, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0056
+2026-12-11 18:19:46,946 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1519, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005630055875322309, status=ok, epsilon_gap=0.0
+2026-12-11 18:19:46,947 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1519, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0056
+2026-12-11 18:19:46,947 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1519, initial_noise_scale=0.0056
+2026-12-11 18:19:46,960 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:19:46,960 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:19:46,960 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:19:46,960 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:19:46,960 - INFO -   - Steps: 25 → 12
+2026-12-11 18:19:46,961 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:19:46,961 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:19:47,899 - INFO -   Feasible calibration: epochs=25, batch=1519, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0056
+2026-12-11 18:19:47,899 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1519, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005630055875322309, status=ok, epsilon_gap=0.0
+2026-12-11 18:19:47,900 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1519, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0056
+2026-12-11 18:19:47,900 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1519, initial_noise_scale=0.0056
+2026-12-11 18:19:47,913 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:19:47,913 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:19:47,913 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:19:47,913 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:19:47,913 - INFO -   - Steps: 25 → 12
+2026-12-11 18:19:47,913 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:19:47,913 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:21:24,313 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.750458, sigma=66.5362, noise_scale=0.0065
+2026-12-11 18:21:24,313 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7504580432392818, sigma=66.53620137425142, noise_scale=0.006497675915454241, status=ok, epsilon_gap=0.0
+2026-12-11 18:21:24,313 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.750458, σ=66.5362, noise_scale=0.0065
+2026-12-11 18:21:24,313 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0065
+2026-12-11 18:21:25,536 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.755441, sigma=66.9779, noise_scale=0.0065
+2026-12-11 18:21:25,536 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7554407967539654, sigma=66.97790574069464, noise_scale=0.006540811107489711, status=ok, epsilon_gap=0.0
+2026-12-11 18:21:25,536 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.755441, σ=66.9779, noise_scale=0.0065
+2026-12-11 18:21:25,536 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0065
+2026-12-11 18:21:26,128 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.755441, sigma=66.9779, noise_scale=0.0065
+2026-12-11 18:21:26,128 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7554407967539654, sigma=66.97790574069464, noise_scale=0.006540811107489711, status=ok, epsilon_gap=0.0
+2026-12-11 18:21:26,128 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.755441, σ=66.9779, noise_scale=0.0065
+2026-12-11 18:21:26,128 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0065
+2026-12-11 18:22:05,721 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:22:05,721 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:22:05,721 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:22:05,721 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:22:05,721 - INFO -   - Steps: 25 → 12
+2026-12-11 18:22:05,721 - INFO -   - Final noise scale: 0.0065 → 0.0045
+2026-12-11 18:22:05,721 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:22:08,976 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:22:08,977 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:22:08,977 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:22:08,977 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:22:08,977 - INFO -   - Steps: 25 → 12
+2026-12-11 18:22:08,977 - INFO -   - Final noise scale: 0.0065 → 0.0045
+2026-12-11 18:22:08,977 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:22:09,670 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:22:09,670 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:22:09,670 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:22:09,670 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:22:09,670 - INFO -   - Steps: 25 → 12
+2026-12-11 18:22:09,670 - INFO -   - Final noise scale: 0.0065 → 0.0045
+2026-12-11 18:22:09,671 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:23:53,866 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.468543, sigma=58.6180, noise_scale=0.0057
+2026-12-11 18:23:53,866 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4685426675817891, sigma=58.617988202279314, noise_scale=0.00572441291037884, status=ok, epsilon_gap=0.0
+2026-12-11 18:23:53,866 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.468543, σ=58.6180, noise_scale=0.0057
+2026-12-11 18:23:53,867 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0057
+2026-12-11 18:23:58,433 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.468543, sigma=58.6180, noise_scale=0.0057
+2026-12-11 18:23:58,433 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4685426675817891, sigma=58.617988202279314, noise_scale=0.00572441291037884, status=ok, epsilon_gap=0.0
+2026-12-11 18:23:58,433 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.468543, σ=58.6180, noise_scale=0.0057
+2026-12-11 18:23:58,433 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0057
+2026-12-11 18:24:00,333 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.468543, sigma=58.6180, noise_scale=0.0057
+2026-12-11 18:24:00,333 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4685426675817891, sigma=58.617988202279314, noise_scale=0.00572441291037884, status=ok, epsilon_gap=0.0
+2026-12-11 18:24:00,333 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.468543, σ=58.6180, noise_scale=0.0057
+2026-12-11 18:24:00,333 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0057
+2026-12-11 18:24:31,835 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:24:31,835 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:24:31,836 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:24:31,836 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:24:31,836 - INFO -   - Steps: 50 → 76
+2026-12-11 18:24:31,836 - INFO -   - Final noise scale: 0.0057 → 0.0070
+2026-12-11 18:24:37,004 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:24:37,004 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:24:37,004 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:24:37,004 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:24:37,004 - INFO -   - Steps: 50 → 76
+2026-12-11 18:24:37,004 - INFO -   - Final noise scale: 0.0057 → 0.0070
+2026-12-11 18:24:38,984 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:24:38,984 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:24:38,984 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:24:38,984 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:24:38,985 - INFO -   - Steps: 50 → 76
+2026-12-11 18:24:38,985 - INFO -   - Final noise scale: 0.0057 → 0.0070
+2026-12-11 18:26:10,932 - INFO -   Feasible calibration: epochs=25, batch=811, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0105
+2026-12-11 18:26:10,933 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=811, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010545073828131427, status=ok, epsilon_gap=0.0
+2026-12-11 18:26:10,933 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=811, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0105
+2026-12-11 18:26:10,933 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=811, initial_noise_scale=0.0105
+2026-12-11 18:26:10,946 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:26:10,946 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:26:10,946 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:26:10,946 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:26:10,946 - INFO -   - Steps: 25 → 12
+2026-12-11 18:26:10,946 - INFO -   - Final noise scale: 0.0105 → 0.0073
+2026-12-11 18:26:10,946 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:26:16,179 - INFO -   Feasible calibration: epochs=25, batch=811, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0105
+2026-12-11 18:26:16,179 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=811, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010545073828131427, status=ok, epsilon_gap=0.0
+2026-12-11 18:26:16,179 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=811, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0105
+2026-12-11 18:26:16,179 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=811, initial_noise_scale=0.0105
+2026-12-11 18:26:16,193 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:26:16,193 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:26:16,193 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:26:16,193 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:26:16,193 - INFO -   - Steps: 25 → 12
+2026-12-11 18:26:16,193 - INFO -   - Final noise scale: 0.0105 → 0.0073
+2026-12-11 18:26:16,193 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:26:18,658 - INFO -   Feasible calibration: epochs=25, batch=811, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0105
+2026-12-11 18:26:18,658 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=811, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010545073828131427, status=ok, epsilon_gap=0.0
+2026-12-11 18:26:18,658 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=811, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0105
+2026-12-11 18:26:18,658 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=811, initial_noise_scale=0.0105
+2026-12-11 18:26:18,672 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:26:18,672 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:26:18,672 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:26:18,672 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:26:18,672 - INFO -   - Steps: 25 → 12
+2026-12-11 18:26:18,672 - INFO -   - Final noise scale: 0.0105 → 0.0073
+2026-12-11 18:26:18,672 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:26:19,678 - INFO -   Feasible calibration: epochs=25, batch=1605, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0053
+2026-12-11 18:26:19,678 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1605, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005328383099448341, status=ok, epsilon_gap=0.0
+2026-12-11 18:26:19,678 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1605, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0053
+2026-12-11 18:26:19,678 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1605, initial_noise_scale=0.0053
+2026-12-11 18:26:19,690 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:26:19,690 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:26:19,690 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:26:19,690 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:26:19,690 - INFO -   - Steps: 25 → 12
+2026-12-11 18:26:19,690 - INFO -   - Final noise scale: 0.0053 → 0.0037
+2026-12-11 18:26:19,690 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:26:24,892 - INFO -   Feasible calibration: epochs=25, batch=1605, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0053
+2026-12-11 18:26:24,892 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1605, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005328383099448341, status=ok, epsilon_gap=0.0
+2026-12-11 18:26:24,892 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1605, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0053
+2026-12-11 18:26:24,892 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1605, initial_noise_scale=0.0053
+2026-12-11 18:26:24,905 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:26:24,906 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:26:24,906 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:26:24,906 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:26:24,906 - INFO -   - Steps: 25 → 12
+2026-12-11 18:26:24,906 - INFO -   - Final noise scale: 0.0053 → 0.0037
+2026-12-11 18:26:24,906 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:26:27,340 - INFO -   Feasible calibration: epochs=25, batch=1605, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0053
+2026-12-11 18:26:27,340 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1605, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005328383099448341, status=ok, epsilon_gap=0.0
+2026-12-11 18:26:27,340 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1605, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0053
+2026-12-11 18:26:27,340 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1605, initial_noise_scale=0.0053
+2026-12-11 18:26:27,353 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:26:27,353 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:26:27,353 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:26:27,353 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:26:27,353 - INFO -   - Steps: 25 → 12
+2026-12-11 18:26:27,353 - INFO -   - Final noise scale: 0.0053 → 0.0037
+2026-12-11 18:26:27,353 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:27:52,620 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.743916, sigma=65.9563, noise_scale=0.0064
+2026-12-11 18:27:52,620 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.743915728296404, sigma=65.95628889251823, noise_scale=0.006441043837159984, status=ok, epsilon_gap=0.0
+2026-12-11 18:27:52,620 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.743916, σ=65.9563, noise_scale=0.0064
+2026-12-11 18:27:52,620 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0064
+2026-12-11 18:27:58,056 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.744186, sigma=65.9802, noise_scale=0.0064
+2026-12-11 18:27:58,057 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7441860465116279, sigma=65.98024500394834, noise_scale=0.006443383301166831, status=ok, epsilon_gap=0.0
+2026-12-11 18:27:58,057 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.744186, σ=65.9802, noise_scale=0.0064
+2026-12-11 18:27:58,057 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0064
+2026-12-11 18:28:00,780 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.745812, sigma=66.1244, noise_scale=0.0065
+2026-12-11 18:28:00,780 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7458120903131829, sigma=66.12438645030875, noise_scale=0.006457459614287964, status=ok, epsilon_gap=0.0
+2026-12-11 18:28:00,781 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.745812, σ=66.1244, noise_scale=0.0065
+2026-12-11 18:28:00,781 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0065
+2026-12-11 18:28:32,729 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:28:32,729 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:28:32,729 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:28:32,729 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:28:32,729 - INFO -   - Steps: 25 → 12
+2026-12-11 18:28:32,729 - INFO -   - Final noise scale: 0.0064 → 0.0044
+2026-12-11 18:28:32,729 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:28:37,741 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:28:37,741 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:28:37,742 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:28:37,742 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:28:37,742 - INFO -   - Steps: 25 → 12
+2026-12-11 18:28:37,742 - INFO -   - Final noise scale: 0.0064 → 0.0044
+2026-12-11 18:28:37,742 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:28:39,380 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:28:39,380 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:28:39,380 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:28:39,380 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:28:39,380 - INFO -   - Steps: 25 → 12
+2026-12-11 18:28:39,380 - INFO -   - Final noise scale: 0.0065 → 0.0044
+2026-12-11 18:28:39,380 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:30:08,579 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.458063, sigma=57.3072, noise_scale=0.0056
+2026-12-11 18:30:08,579 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.45806307313800043, sigma=57.3072200090758, noise_scale=0.0055964082040113085, status=ok, epsilon_gap=0.0
+2026-12-11 18:30:08,579 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.458063, σ=57.3072, noise_scale=0.0056
+2026-12-11 18:30:08,579 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 18:30:14,324 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.458063, sigma=57.3072, noise_scale=0.0056
+2026-12-11 18:30:14,324 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.45806307313800043, sigma=57.3072200090758, noise_scale=0.0055964082040113085, status=ok, epsilon_gap=0.0
+2026-12-11 18:30:14,324 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.458063, σ=57.3072, noise_scale=0.0056
+2026-12-11 18:30:14,324 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 18:30:14,484 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.458473, sigma=57.3585, noise_scale=0.0056
+2026-12-11 18:30:14,484 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.45847324826505487, sigma=57.35852384354851, noise_scale=0.005601418344096535, status=ok, epsilon_gap=0.0
+2026-12-11 18:30:14,484 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.458473, σ=57.3585, noise_scale=0.0056
+2026-12-11 18:30:14,485 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 18:30:41,923 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:30:41,923 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:30:41,923 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:30:41,923 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:30:41,923 - INFO -   - Steps: 50 → 76
+2026-12-11 18:30:41,923 - INFO -   - Final noise scale: 0.0056 → 0.0069
+2026-12-11 18:30:47,564 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:30:47,564 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:30:47,564 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:30:47,564 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:30:47,564 - INFO -   - Steps: 50 → 76
+2026-12-11 18:30:47,565 - INFO -   - Final noise scale: 0.0056 → 0.0069
+2026-12-11 18:30:47,620 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:30:47,620 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:30:47,620 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:30:47,620 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:30:47,620 - INFO -   - Steps: 50 → 76
+2026-12-11 18:30:47,620 - INFO -   - Final noise scale: 0.0056 → 0.0069
+2026-12-11 18:32:09,632 - INFO -   Feasible calibration: epochs=25, batch=927, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0092
+2026-12-11 18:32:09,632 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=927, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009225517664093406, status=ok, epsilon_gap=0.0
+2026-12-11 18:32:09,632 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=927, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0092
+2026-12-11 18:32:09,632 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=927, initial_noise_scale=0.0092
+2026-12-11 18:32:09,644 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:32:09,644 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:32:09,644 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:32:09,644 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:32:09,644 - INFO -   - Steps: 25 → 12
+2026-12-11 18:32:09,644 - INFO -   - Final noise scale: 0.0092 → 0.0064
+2026-12-11 18:32:09,644 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:32:10,728 - INFO -   Feasible calibration: epochs=25, batch=927, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0092
+2026-12-11 18:32:10,728 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=927, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009225517664093406, status=ok, epsilon_gap=0.0
+2026-12-11 18:32:10,728 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=927, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0092
+2026-12-11 18:32:10,728 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=927, initial_noise_scale=0.0092
+2026-12-11 18:32:10,739 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:32:10,739 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:32:10,739 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:32:10,739 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:32:10,739 - INFO -   - Steps: 25 → 12
+2026-12-11 18:32:10,740 - INFO -   - Final noise scale: 0.0092 → 0.0064
+2026-12-11 18:32:10,740 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:32:15,586 - INFO -   Feasible calibration: epochs=25, batch=927, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0092
+2026-12-11 18:32:15,586 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=927, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009225517664093406, status=ok, epsilon_gap=0.0
+2026-12-11 18:32:15,586 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=927, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0092
+2026-12-11 18:32:15,586 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=927, initial_noise_scale=0.0092
+2026-12-11 18:32:15,599 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:32:15,599 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:32:15,599 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:32:15,599 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:32:15,599 - INFO -   - Steps: 25 → 12
+2026-12-11 18:32:15,599 - INFO -   - Final noise scale: 0.0092 → 0.0064
+2026-12-11 18:32:15,599 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:32:17,252 - INFO -   Feasible calibration: epochs=25, batch=1705, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0050
+2026-12-11 18:32:17,252 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1705, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005015867961650784, status=ok, epsilon_gap=0.0
+2026-12-11 18:32:17,252 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1705, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0050
+2026-12-11 18:32:17,252 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1705, initial_noise_scale=0.0050
+2026-12-11 18:32:17,266 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:32:17,266 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:32:17,266 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:32:17,266 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:32:17,266 - INFO -   - Steps: 25 → 12
+2026-12-11 18:32:17,266 - INFO -   - Final noise scale: 0.0050 → 0.0035
+2026-12-11 18:32:17,267 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:32:18,870 - INFO -   Feasible calibration: epochs=25, batch=1705, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0050
+2026-12-11 18:32:18,870 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1705, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005015867961650784, status=ok, epsilon_gap=0.0
+2026-12-11 18:32:18,870 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1705, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0050
+2026-12-11 18:32:18,870 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1705, initial_noise_scale=0.0050
+2026-12-11 18:32:18,886 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:32:18,886 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:32:18,886 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:32:18,886 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:32:18,886 - INFO -   - Steps: 25 → 12
+2026-12-11 18:32:18,886 - INFO -   - Final noise scale: 0.0050 → 0.0035
+2026-12-11 18:32:18,886 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:32:24,592 - INFO -   Feasible calibration: epochs=25, batch=1705, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0050
+2026-12-11 18:32:24,592 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1705, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005015867961650784, status=ok, epsilon_gap=0.0
+2026-12-11 18:32:24,592 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1705, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0050
+2026-12-11 18:32:24,592 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1705, initial_noise_scale=0.0050
+2026-12-11 18:32:24,605 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:32:24,606 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:32:24,606 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:32:24,606 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:32:24,606 - INFO -   - Steps: 25 → 12
+2026-12-11 18:32:24,606 - INFO -   - Final noise scale: 0.0050 → 0.0035
+2026-12-11 18:32:24,606 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:33:56,360 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.688866, sigma=61.0766, noise_scale=0.0060
+2026-12-11 18:33:56,360 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6888664648503195, sigma=61.076600184481, noise_scale=0.0059645117367657235, status=ok, epsilon_gap=0.0
+2026-12-11 18:33:56,360 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.688866, σ=61.0766, noise_scale=0.0060
+2026-12-11 18:33:56,360 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0060
+2026-12-11 18:33:58,238 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.688866, sigma=61.0766, noise_scale=0.0060
+2026-12-11 18:33:58,239 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6888664648503195, sigma=61.076600184481, noise_scale=0.0059645117367657235, status=ok, epsilon_gap=0.0
+2026-12-11 18:33:58,239 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.688866, σ=61.0766, noise_scale=0.0060
+2026-12-11 18:33:58,239 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0060
+2026-12-11 18:34:01,623 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.688866, sigma=61.0766, noise_scale=0.0060
+2026-12-11 18:34:01,623 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6888664648503195, sigma=61.076600184481, noise_scale=0.0059645117367657235, status=ok, epsilon_gap=0.0
+2026-12-11 18:34:01,623 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.688866, σ=61.0766, noise_scale=0.0060
+2026-12-11 18:34:01,623 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0060
+2026-12-11 18:34:36,991 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:34:36,991 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:34:36,991 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:34:36,991 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:34:36,991 - INFO -   - Steps: 25 → 12
+2026-12-11 18:34:36,991 - INFO -   - Final noise scale: 0.0060 → 0.0041
+2026-12-11 18:34:36,991 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:34:39,137 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:34:39,137 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:34:39,138 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:34:39,138 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:34:39,138 - INFO -   - Steps: 25 → 12
+2026-12-11 18:34:39,138 - INFO -   - Final noise scale: 0.0060 → 0.0041
+2026-12-11 18:34:39,138 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:34:42,702 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:34:42,702 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:34:42,702 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:34:42,702 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:34:42,702 - INFO -   - Steps: 25 → 12
+2026-12-11 18:34:42,702 - INFO -   - Final noise scale: 0.0060 → 0.0041
+2026-12-11 18:34:42,702 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:36:22,989 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.440714, sigma=55.1373, noise_scale=0.0054
+2026-12-11 18:36:22,990 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.44071443942328387, sigma=55.13730108801638, noise_scale=0.0053845020593766, status=ok, epsilon_gap=0.0
+2026-12-11 18:36:22,990 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.440714, σ=55.1373, noise_scale=0.0054
+2026-12-11 18:36:22,990 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0054
+2026-12-11 18:36:26,359 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.440714, sigma=55.1373, noise_scale=0.0054
+2026-12-11 18:36:26,359 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.44071443942328387, sigma=55.13730108801638, noise_scale=0.0053845020593766, status=ok, epsilon_gap=0.0
+2026-12-11 18:36:26,359 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.440714, σ=55.1373, noise_scale=0.0054
+2026-12-11 18:36:26,359 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0054
+2026-12-11 18:36:31,029 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.440714, sigma=55.1373, noise_scale=0.0054
+2026-12-11 18:36:31,029 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.44071443942328387, sigma=55.13730108801638, noise_scale=0.0053845020593766, status=ok, epsilon_gap=0.0
+2026-12-11 18:36:31,029 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.440714, σ=55.1373, noise_scale=0.0054
+2026-12-11 18:36:31,029 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0054
+2026-12-11 18:37:03,257 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:03,257 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:37:03,257 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:37:03,257 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:03,257 - INFO -   - Steps: 50 → 76
+2026-12-11 18:37:03,257 - INFO -   - Final noise scale: 0.0054 → 0.0066
+2026-12-11 18:37:06,137 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:06,137 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:37:06,137 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:37:06,137 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:06,137 - INFO -   - Steps: 50 → 76
+2026-12-11 18:37:06,137 - INFO -   - Final noise scale: 0.0054 → 0.0066
+2026-12-11 18:37:11,735 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:11,735 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:37:11,735 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:37:11,735 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:11,735 - INFO -   - Steps: 50 → 76
+2026-12-11 18:37:11,735 - INFO -   - Final noise scale: 0.0054 → 0.0066
+2026-12-11 18:37:34,077 - INFO -   Feasible calibration: epochs=25, batch=876, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0098
+2026-12-11 18:37:34,077 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=876, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009762619719879665, status=ok, epsilon_gap=0.0
+2026-12-11 18:37:34,077 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=876, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0098
+2026-12-11 18:37:34,077 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=876, initial_noise_scale=0.0098
+2026-12-11 18:37:34,093 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:34,093 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:37:34,093 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:37:34,093 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:34,093 - INFO -   - Steps: 25 → 12
+2026-12-11 18:37:34,093 - INFO -   - Final noise scale: 0.0098 → 0.0068
+2026-12-11 18:37:34,093 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:37:35,953 - INFO -   Feasible calibration: epochs=25, batch=876, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0098
+2026-12-11 18:37:35,953 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=876, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009762619719879665, status=ok, epsilon_gap=0.0
+2026-12-11 18:37:35,953 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=876, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0098
+2026-12-11 18:37:35,953 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=876, initial_noise_scale=0.0098
+2026-12-11 18:37:35,968 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:35,968 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:37:35,968 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:37:35,969 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:35,969 - INFO -   - Steps: 25 → 12
+2026-12-11 18:37:35,969 - INFO -   - Final noise scale: 0.0098 → 0.0068
+2026-12-11 18:37:35,969 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:37:43,840 - INFO -   Feasible calibration: epochs=25, batch=876, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0098
+2026-12-11 18:37:43,840 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=876, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009762619719879665, status=ok, epsilon_gap=0.0
+2026-12-11 18:37:43,840 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=876, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0098
+2026-12-11 18:37:43,841 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=876, initial_noise_scale=0.0098
+2026-12-11 18:37:43,857 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:43,857 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:37:43,857 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:37:43,857 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:43,858 - INFO -   - Steps: 25 → 12
+2026-12-11 18:37:43,858 - INFO -   - Final noise scale: 0.0098 → 0.0068
+2026-12-11 18:37:43,858 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:37:48,275 - INFO -   Feasible calibration: epochs=25, batch=1844, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0046
+2026-12-11 18:37:48,275 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1844, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.0046377737931749385, status=ok, epsilon_gap=0.0
+2026-12-11 18:37:48,275 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1844, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0046
+2026-12-11 18:37:48,275 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1844, initial_noise_scale=0.0046
+2026-12-11 18:37:48,291 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:48,291 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:37:48,291 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:37:48,291 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:48,291 - INFO -   - Steps: 25 → 12
+2026-12-11 18:37:48,291 - INFO -   - Final noise scale: 0.0046 → 0.0032
+2026-12-11 18:37:48,291 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:37:50,024 - INFO -   Feasible calibration: epochs=25, batch=1844, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0046
+2026-12-11 18:37:50,024 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1844, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.0046377737931749385, status=ok, epsilon_gap=0.0
+2026-12-11 18:37:50,024 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1844, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0046
+2026-12-11 18:37:50,024 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1844, initial_noise_scale=0.0046
+2026-12-11 18:37:50,040 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:50,040 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:37:50,040 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:37:50,040 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:50,040 - INFO -   - Steps: 25 → 12
+2026-12-11 18:37:50,040 - INFO -   - Final noise scale: 0.0046 → 0.0032
+2026-12-11 18:37:50,040 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:37:58,278 - INFO -   Feasible calibration: epochs=25, batch=1844, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0046
+2026-12-11 18:37:58,279 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1844, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.0046377737931749385, status=ok, epsilon_gap=0.0
+2026-12-11 18:37:58,279 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1844, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0046
+2026-12-11 18:37:58,279 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1844, initial_noise_scale=0.0046
+2026-12-11 18:37:58,294 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:37:58,294 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:37:58,294 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:37:58,294 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:37:58,294 - INFO -   - Steps: 25 → 12
+2026-12-11 18:37:58,294 - INFO -   - Final noise scale: 0.0046 → 0.0032
+2026-12-11 18:37:58,294 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:40:51,685 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.650159, sigma=57.6455, noise_scale=0.0056
+2026-12-11 18:40:51,686 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6501587301587302, sigma=57.645534554330055, noise_scale=0.005629446733821295, status=ok, epsilon_gap=0.0
+2026-12-11 18:40:51,686 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.650159, σ=57.6455, noise_scale=0.0056
+2026-12-11 18:40:51,686 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 18:40:53,579 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.650159, sigma=57.6455, noise_scale=0.0056
+2026-12-11 18:40:53,579 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6501587301587302, sigma=57.645534554330055, noise_scale=0.005629446733821295, status=ok, epsilon_gap=0.0
+2026-12-11 18:40:53,579 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.650159, σ=57.6455, noise_scale=0.0056
+2026-12-11 18:40:53,580 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 18:41:02,639 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.650159, sigma=57.6455, noise_scale=0.0056
+2026-12-11 18:41:02,639 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6501587301587302, sigma=57.645534554330055, noise_scale=0.005629446733821295, status=ok, epsilon_gap=0.0
+2026-12-11 18:41:02,639 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.650159, σ=57.6455, noise_scale=0.0056
+2026-12-11 18:41:02,639 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 18:41:32,674 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:41:32,675 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:41:32,675 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:41:32,675 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:41:32,675 - INFO -   - Steps: 25 → 12
+2026-12-11 18:41:32,675 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:41:32,675 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:41:35,072 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:41:35,072 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:41:35,072 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:41:35,072 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:41:35,072 - INFO -   - Steps: 25 → 12
+2026-12-11 18:41:35,072 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:41:35,072 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:41:44,552 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:41:44,552 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:41:44,552 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:41:44,552 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:41:44,553 - INFO -   - Steps: 25 → 12
+2026-12-11 18:41:44,553 - INFO -   - Final noise scale: 0.0056 → 0.0039
+2026-12-11 18:41:44,553 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:44:22,555 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.418557, sigma=52.3660, noise_scale=0.0051
+2026-12-11 18:44:22,555 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4185571224197834, sigma=52.3659576984551, noise_scale=0.005113863056489756, status=ok, epsilon_gap=0.0
+2026-12-11 18:44:22,555 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.418557, σ=52.3660, noise_scale=0.0051
+2026-12-11 18:44:22,556 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0051
+2026-12-11 18:44:24,017 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.418643, sigma=52.3767, noise_scale=0.0051
+2026-12-11 18:44:24,017 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4186426819296811, sigma=52.376659187905176, noise_scale=0.005114908123818865, status=ok, epsilon_gap=0.0
+2026-12-11 18:44:24,017 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.418643, σ=52.3767, noise_scale=0.0051
+2026-12-11 18:44:24,017 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0051
+2026-12-11 18:44:33,232 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.418643, sigma=52.3767, noise_scale=0.0051
+2026-12-11 18:44:33,233 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4186426819296811, sigma=52.376659187905176, noise_scale=0.005114908123818865, status=ok, epsilon_gap=0.0
+2026-12-11 18:44:33,233 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.418643, σ=52.3767, noise_scale=0.0051
+2026-12-11 18:44:33,233 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0051
+2026-12-11 18:44:55,514 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:44:55,514 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:44:55,514 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:44:55,514 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:44:55,514 - INFO -   - Steps: 50 → 76
+2026-12-11 18:44:55,514 - INFO -   - Final noise scale: 0.0051 → 0.0063
+2026-12-11 18:44:56,894 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:44:56,894 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:44:56,894 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:44:56,895 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:44:56,895 - INFO -   - Steps: 50 → 76
+2026-12-11 18:44:56,895 - INFO -   - Final noise scale: 0.0051 → 0.0063
+2026-12-11 18:45:06,126 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:06,126 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:45:06,126 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:45:06,126 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:06,126 - INFO -   - Steps: 50 → 76
+2026-12-11 18:45:06,126 - INFO -   - Final noise scale: 0.0051 → 0.0063
+2026-12-11 18:45:13,936 - INFO -   Feasible calibration: epochs=25, batch=909, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0094
+2026-12-11 18:45:13,936 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=909, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009408201182194265, status=ok, epsilon_gap=0.0
+2026-12-11 18:45:13,936 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=909, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0094
+2026-12-11 18:45:13,936 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=909, initial_noise_scale=0.0094
+2026-12-11 18:45:13,948 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:13,948 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:45:13,948 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:45:13,948 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:13,948 - INFO -   - Steps: 25 → 12
+2026-12-11 18:45:13,948 - INFO -   - Final noise scale: 0.0094 → 0.0065
+2026-12-11 18:45:13,948 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:45:15,376 - INFO -   Feasible calibration: epochs=25, batch=909, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0094
+2026-12-11 18:45:15,376 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=909, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009408201182194265, status=ok, epsilon_gap=0.0
+2026-12-11 18:45:15,376 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=909, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0094
+2026-12-11 18:45:15,376 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=909, initial_noise_scale=0.0094
+2026-12-11 18:45:15,387 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:15,388 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:45:15,388 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:45:15,388 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:15,388 - INFO -   - Steps: 25 → 12
+2026-12-11 18:45:15,388 - INFO -   - Final noise scale: 0.0094 → 0.0065
+2026-12-11 18:45:15,388 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:45:21,533 - INFO -   Feasible calibration: epochs=25, batch=1700, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0050
+2026-12-11 18:45:21,533 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1700, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005030620514479169, status=ok, epsilon_gap=0.0
+2026-12-11 18:45:21,533 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1700, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0050
+2026-12-11 18:45:21,533 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1700, initial_noise_scale=0.0050
+2026-12-11 18:45:21,545 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:21,545 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:45:21,545 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:45:21,545 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:21,545 - INFO -   - Steps: 25 → 12
+2026-12-11 18:45:21,545 - INFO -   - Final noise scale: 0.0050 → 0.0035
+2026-12-11 18:45:21,545 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:45:22,973 - INFO -   Feasible calibration: epochs=25, batch=1683, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0051
+2026-12-11 18:45:22,973 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1683, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005081434863110272, status=ok, epsilon_gap=0.0
+2026-12-11 18:45:22,973 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1683, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0051
+2026-12-11 18:45:22,973 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1683, initial_noise_scale=0.0051
+2026-12-11 18:45:22,984 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:22,984 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:45:22,984 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:45:22,985 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:22,985 - INFO -   - Steps: 25 → 12
+2026-12-11 18:45:22,985 - INFO -   - Final noise scale: 0.0051 → 0.0035
+2026-12-11 18:45:22,985 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:45:24,979 - INFO -   Feasible calibration: epochs=25, batch=909, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0094
+2026-12-11 18:45:24,979 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=909, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.009408201182194265, status=ok, epsilon_gap=0.0
+2026-12-11 18:45:24,979 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=909, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0094
+2026-12-11 18:45:24,979 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=909, initial_noise_scale=0.0094
+2026-12-11 18:45:24,991 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:24,991 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:45:24,991 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:45:24,991 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:24,991 - INFO -   - Steps: 25 → 12
+2026-12-11 18:45:24,991 - INFO -   - Final noise scale: 0.0094 → 0.0065
+2026-12-11 18:45:24,991 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:45:32,527 - INFO -   Feasible calibration: epochs=25, batch=1683, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0051
+2026-12-11 18:45:32,527 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1683, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005081434863110272, status=ok, epsilon_gap=0.0
+2026-12-11 18:45:32,527 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1683, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0051
+2026-12-11 18:45:32,527 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1683, initial_noise_scale=0.0051
+2026-12-11 18:45:32,538 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:45:32,538 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:45:32,538 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:45:32,538 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:45:32,538 - INFO -   - Steps: 25 → 12
+2026-12-11 18:45:32,538 - INFO -   - Final noise scale: 0.0051 → 0.0035
+2026-12-11 18:45:32,538 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:47:43,546 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.690725, sigma=61.2414, noise_scale=0.0060
+2026-12-11 18:47:43,546 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6907251264755481, sigma=61.24135872610051, noise_scale=0.005980601438095753, status=ok, epsilon_gap=0.0
+2026-12-11 18:47:43,546 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.690725, σ=61.2414, noise_scale=0.0060
+2026-12-11 18:47:43,546 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0060
+2026-12-11 18:47:43,614 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.688403, sigma=61.0356, noise_scale=0.0060
+2026-12-11 18:47:43,614 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6884033613445378, sigma=61.03555436816752, noise_scale=0.005960503356266359, status=ok, epsilon_gap=0.0
+2026-12-11 18:47:43,614 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.688403, σ=61.0356, noise_scale=0.0060
+2026-12-11 18:47:43,614 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0060
+2026-12-11 18:47:53,834 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.688403, sigma=61.0356, noise_scale=0.0060
+2026-12-11 18:47:53,834 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6884033613445378, sigma=61.03555436816752, noise_scale=0.005960503356266359, status=ok, epsilon_gap=0.0
+2026-12-11 18:47:53,834 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.688403, σ=61.0356, noise_scale=0.0060
+2026-12-11 18:47:53,834 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0060
+2026-12-11 18:48:16,931 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:48:16,931 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:48:16,931 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:48:16,931 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:48:16,931 - INFO -   - Steps: 25 → 12
+2026-12-11 18:48:16,931 - INFO -   - Final noise scale: 0.0060 → 0.0041
+2026-12-11 18:48:16,931 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:48:17,013 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:48:17,014 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:48:17,014 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:48:17,014 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:48:17,014 - INFO -   - Steps: 25 → 12
+2026-12-11 18:48:17,014 - INFO -   - Final noise scale: 0.0060 → 0.0041
+2026-12-11 18:48:17,014 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:48:26,722 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:48:26,722 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:48:26,722 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:48:26,722 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:48:26,722 - INFO -   - Steps: 25 → 12
+2026-12-11 18:48:26,722 - INFO -   - Final noise scale: 0.0060 → 0.0041
+2026-12-11 18:48:26,722 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:50:31,695 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.436488, sigma=54.6086, noise_scale=0.0053
+2026-12-11 18:50:31,695 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.43648763853367434, sigma=54.60862768143266, noise_scale=0.005332873797014908, status=ok, epsilon_gap=0.0
+2026-12-11 18:50:31,695 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.436488, σ=54.6086, noise_scale=0.0053
+2026-12-11 18:50:31,695 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0053
+2026-12-11 18:50:36,350 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.436953, sigma=54.6669, noise_scale=0.0053
+2026-12-11 18:50:36,350 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.43695327501600173, sigma=54.666867771996586, noise_scale=0.005338561305859042, status=ok, epsilon_gap=0.0
+2026-12-11 18:50:36,350 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.436953, σ=54.6669, noise_scale=0.0053
+2026-12-11 18:50:36,350 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0053
+2026-12-11 18:50:48,589 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.436953, sigma=54.6669, noise_scale=0.0053
+2026-12-11 18:50:48,589 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.43695327501600173, sigma=54.666867771996586, noise_scale=0.005338561305859042, status=ok, epsilon_gap=0.0
+2026-12-11 18:50:48,589 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.436953, σ=54.6669, noise_scale=0.0053
+2026-12-11 18:50:48,589 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0053
+2026-12-11 18:51:06,037 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:06,037 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:51:06,037 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:51:06,037 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:06,037 - INFO -   - Steps: 50 → 76
+2026-12-11 18:51:06,037 - INFO -   - Final noise scale: 0.0053 → 0.0066
+2026-12-11 18:51:10,684 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:10,684 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:51:10,684 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:51:10,684 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:10,684 - INFO -   - Steps: 50 → 76
+2026-12-11 18:51:10,684 - INFO -   - Final noise scale: 0.0053 → 0.0066
+2026-12-11 18:51:23,596 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:23,596 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:51:23,596 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:51:23,596 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:23,596 - INFO -   - Steps: 50 → 76
+2026-12-11 18:51:23,596 - INFO -   - Final noise scale: 0.0053 → 0.0066
+2026-12-11 18:51:30,724 - INFO -   Feasible calibration: epochs=25, batch=830, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0103
+2026-12-11 18:51:30,724 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=830, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010303680571824804, status=ok, epsilon_gap=0.0
+2026-12-11 18:51:30,724 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=830, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0103
+2026-12-11 18:51:30,724 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=830, initial_noise_scale=0.0103
+2026-12-11 18:51:30,740 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:30,740 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:51:30,740 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:51:30,740 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:30,740 - INFO -   - Steps: 25 → 12
+2026-12-11 18:51:30,740 - INFO -   - Final noise scale: 0.0103 → 0.0071
+2026-12-11 18:51:30,740 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:51:35,874 - INFO -   Feasible calibration: epochs=25, batch=830, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0103
+2026-12-11 18:51:35,875 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=830, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010303680571824804, status=ok, epsilon_gap=0.0
+2026-12-11 18:51:35,875 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=830, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0103
+2026-12-11 18:51:35,875 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=830, initial_noise_scale=0.0103
+2026-12-11 18:51:35,890 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:35,890 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:51:35,890 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:51:35,890 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:35,890 - INFO -   - Steps: 25 → 12
+2026-12-11 18:51:35,890 - INFO -   - Final noise scale: 0.0103 → 0.0071
+2026-12-11 18:51:35,890 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:51:38,647 - INFO -   Feasible calibration: epochs=25, batch=1479, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0058
+2026-12-11 18:51:38,647 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1479, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005782322430435826, status=ok, epsilon_gap=0.0
+2026-12-11 18:51:38,647 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1479, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0058
+2026-12-11 18:51:38,647 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1479, initial_noise_scale=0.0058
+2026-12-11 18:51:38,663 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:38,663 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:51:38,663 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:51:38,663 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:38,663 - INFO -   - Steps: 25 → 12
+2026-12-11 18:51:38,663 - INFO -   - Final noise scale: 0.0058 → 0.0040
+2026-12-11 18:51:38,663 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:51:43,677 - INFO -   Feasible calibration: epochs=25, batch=1479, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0058
+2026-12-11 18:51:43,677 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1479, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005782322430435826, status=ok, epsilon_gap=0.0
+2026-12-11 18:51:43,677 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1479, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0058
+2026-12-11 18:51:43,677 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1479, initial_noise_scale=0.0058
+2026-12-11 18:51:43,691 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:43,691 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:51:43,691 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:51:43,691 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:43,691 - INFO -   - Steps: 25 → 12
+2026-12-11 18:51:43,691 - INFO -   - Final noise scale: 0.0058 → 0.0040
+2026-12-11 18:51:43,691 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:51:49,754 - INFO -   Feasible calibration: epochs=25, batch=830, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0103
+2026-12-11 18:51:49,754 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=830, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010303680571824804, status=ok, epsilon_gap=0.0
+2026-12-11 18:51:49,754 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=830, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0103
+2026-12-11 18:51:49,754 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=830, initial_noise_scale=0.0103
+2026-12-11 18:51:49,768 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:49,768 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:51:49,768 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:51:49,768 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:49,768 - INFO -   - Steps: 25 → 12
+2026-12-11 18:51:49,768 - INFO -   - Final noise scale: 0.0103 → 0.0071
+2026-12-11 18:51:49,768 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:51:57,924 - INFO -   Feasible calibration: epochs=25, batch=1479, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0058
+2026-12-11 18:51:57,924 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1479, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005782322430435826, status=ok, epsilon_gap=0.0
+2026-12-11 18:51:57,924 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1479, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0058
+2026-12-11 18:51:57,924 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1479, initial_noise_scale=0.0058
+2026-12-11 18:51:57,938 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:51:57,938 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:51:57,938 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:51:57,938 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:51:57,938 - INFO -   - Steps: 25 → 12
+2026-12-11 18:51:57,938 - INFO -   - Final noise scale: 0.0058 → 0.0040
+2026-12-11 18:51:57,938 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:53:16,317 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.775464, sigma=68.7529, noise_scale=0.0067
+2026-12-11 18:53:16,317 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.775463839454752, sigma=68.75285622335512, noise_scale=0.006714146115562024, status=ok, epsilon_gap=0.0
+2026-12-11 18:53:16,317 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.775464, σ=68.7529, noise_scale=0.0067
+2026-12-11 18:53:16,317 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0067
+2026-12-11 18:53:22,174 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.775464, sigma=68.7529, noise_scale=0.0067
+2026-12-11 18:53:22,174 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.775463839454752, sigma=68.75285622335512, noise_scale=0.006714146115562024, status=ok, epsilon_gap=0.0
+2026-12-11 18:53:22,174 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.775464, σ=68.7529, noise_scale=0.0067
+2026-12-11 18:53:22,175 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0067
+2026-12-11 18:53:37,662 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.775464, sigma=68.7529, noise_scale=0.0067
+2026-12-11 18:53:37,662 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.775463839454752, sigma=68.75285622335512, noise_scale=0.006714146115562024, status=ok, epsilon_gap=0.0
+2026-12-11 18:53:37,662 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.775464, σ=68.7529, noise_scale=0.0067
+2026-12-11 18:53:37,662 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0067
+2026-12-11 18:54:00,161 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:54:00,161 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:54:00,161 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:54:00,161 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:54:00,161 - INFO -   - Steps: 25 → 12
+2026-12-11 18:54:00,161 - INFO -   - Final noise scale: 0.0067 → 0.0046
+2026-12-11 18:54:00,161 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:54:06,513 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:54:06,513 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:54:06,513 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:54:06,513 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:54:06,513 - INFO -   - Steps: 25 → 12
+2026-12-11 18:54:06,513 - INFO -   - Final noise scale: 0.0067 → 0.0046
+2026-12-11 18:54:06,513 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:54:21,801 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:54:21,802 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:54:21,802 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:54:21,802 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:54:21,802 - INFO -   - Steps: 25 → 12
+2026-12-11 18:54:21,802 - INFO -   - Final noise scale: 0.0067 → 0.0046
+2026-12-11 18:54:21,802 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:56:58,316 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.485078, sigma=60.6862, noise_scale=0.0059
+2026-12-11 18:56:58,317 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.48507816200852677, sigma=60.68623110652277, noise_scale=0.0059263897564963645, status=ok, epsilon_gap=0.0
+2026-12-11 18:56:58,317 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.485078, σ=60.6862, noise_scale=0.0059
+2026-12-11 18:56:58,317 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 18:57:02,374 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.485078, sigma=60.6862, noise_scale=0.0059
+2026-12-11 18:57:02,374 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.48507816200852677, sigma=60.68623110652277, noise_scale=0.0059263897564963645, status=ok, epsilon_gap=0.0
+2026-12-11 18:57:02,374 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.485078, σ=60.6862, noise_scale=0.0059
+2026-12-11 18:57:02,374 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 18:57:19,036 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.485078, sigma=60.6862, noise_scale=0.0059
+2026-12-11 18:57:19,036 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.48507816200852677, sigma=60.68623110652277, noise_scale=0.0059263897564963645, status=ok, epsilon_gap=0.0
+2026-12-11 18:57:19,036 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.485078, σ=60.6862, noise_scale=0.0059
+2026-12-11 18:57:19,036 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 18:57:36,414 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:57:36,415 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:57:36,415 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:57:36,415 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:57:36,415 - INFO -   - Steps: 50 → 76
+2026-12-11 18:57:36,415 - INFO -   - Final noise scale: 0.0059 → 0.0073
+2026-12-11 18:57:40,850 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:57:40,851 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:57:40,851 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:57:40,851 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:57:40,851 - INFO -   - Steps: 50 → 76
+2026-12-11 18:57:40,851 - INFO -   - Final noise scale: 0.0059 → 0.0073
+2026-12-11 18:57:57,341 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:57:57,341 - INFO -   - Epochs: 25 → 38
+2026-12-11 18:57:57,341 - INFO -   - Burn-in: 10 → 15
+2026-12-11 18:57:57,341 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:57:57,341 - INFO -   - Steps: 50 → 76
+2026-12-11 18:57:57,341 - INFO -   - Final noise scale: 0.0059 → 0.0073
+2026-12-11 18:59:18,482 - INFO -   Feasible calibration: epochs=25, batch=850, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:59:18,483 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=850, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010061241028958338, status=ok, epsilon_gap=0.0
+2026-12-11 18:59:18,483 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=850, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:59:18,483 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=850, initial_noise_scale=0.0101
+2026-12-11 18:59:18,497 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:59:18,498 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:59:18,498 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:59:18,498 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:59:18,498 - INFO -   - Steps: 25 → 12
+2026-12-11 18:59:18,498 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:59:18,498 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:59:23,769 - INFO -   Feasible calibration: epochs=25, batch=850, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:59:23,769 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=850, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010061241028958338, status=ok, epsilon_gap=0.0
+2026-12-11 18:59:23,769 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=850, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:59:23,769 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=850, initial_noise_scale=0.0101
+2026-12-11 18:59:23,783 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:59:23,783 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:59:23,783 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:59:23,783 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:59:23,783 - INFO -   - Steps: 25 → 12
+2026-12-11 18:59:23,783 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:59:23,783 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:59:28,583 - INFO -   Feasible calibration: epochs=25, batch=1654, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0052
+2026-12-11 18:59:28,583 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1654, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005170528944748843, status=ok, epsilon_gap=0.0
+2026-12-11 18:59:28,583 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1654, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0052
+2026-12-11 18:59:28,583 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1654, initial_noise_scale=0.0052
+2026-12-11 18:59:28,598 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:59:28,598 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:59:28,598 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:59:28,598 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:59:28,598 - INFO -   - Steps: 25 → 12
+2026-12-11 18:59:28,598 - INFO -   - Final noise scale: 0.0052 → 0.0036
+2026-12-11 18:59:28,598 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:59:33,842 - INFO -   Feasible calibration: epochs=25, batch=1654, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0052
+2026-12-11 18:59:33,842 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1654, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005170528944748843, status=ok, epsilon_gap=0.0
+2026-12-11 18:59:33,842 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1654, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0052
+2026-12-11 18:59:33,842 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1654, initial_noise_scale=0.0052
+2026-12-11 18:59:33,855 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:59:33,855 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:59:33,855 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:59:33,855 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:59:33,855 - INFO -   - Steps: 25 → 12
+2026-12-11 18:59:33,855 - INFO -   - Final noise scale: 0.0052 → 0.0036
+2026-12-11 18:59:33,855 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:59:41,680 - INFO -   Feasible calibration: epochs=25, batch=850, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0101
+2026-12-11 18:59:41,681 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=850, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010061241028958338, status=ok, epsilon_gap=0.0
+2026-12-11 18:59:41,681 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=850, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0101
+2026-12-11 18:59:41,681 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=850, initial_noise_scale=0.0101
+2026-12-11 18:59:41,695 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:59:41,695 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:59:41,695 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:59:41,695 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:59:41,695 - INFO -   - Steps: 25 → 12
+2026-12-11 18:59:41,695 - INFO -   - Final noise scale: 0.0101 → 0.0070
+2026-12-11 18:59:41,695 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 18:59:51,902 - INFO -   Feasible calibration: epochs=25, batch=1654, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0052
+2026-12-11 18:59:51,903 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1654, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005170528944748843, status=ok, epsilon_gap=0.0
+2026-12-11 18:59:51,903 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1654, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0052
+2026-12-11 18:59:51,903 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1654, initial_noise_scale=0.0052
+2026-12-11 18:59:51,916 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 18:59:51,917 - INFO -   - Epochs: 25 → 12
+2026-12-11 18:59:51,917 - INFO -   - Burn-in: 10 → 5
+2026-12-11 18:59:51,917 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 18:59:51,917 - INFO -   - Steps: 25 → 12
+2026-12-11 18:59:51,917 - INFO -   - Final noise scale: 0.0052 → 0.0036
+2026-12-11 18:59:51,917 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:01:10,946 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.710125, sigma=62.9610, noise_scale=0.0061
+2026-12-11 19:01:10,947 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.710124826629681, sigma=62.96096981827395, noise_scale=0.006148532208815816, status=ok, epsilon_gap=0.0
+2026-12-11 19:01:10,947 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.710125, σ=62.9610, noise_scale=0.0061
+2026-12-11 19:01:10,947 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0061
+2026-12-11 19:01:17,906 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.710864, sigma=63.0265, noise_scale=0.0062
+2026-12-11 19:01:17,906 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7108642832349878, sigma=63.02652454592268, noise_scale=0.0061549340376877626, status=ok, epsilon_gap=0.0
+2026-12-11 19:01:17,906 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.710864, σ=63.0265, noise_scale=0.0062
+2026-12-11 19:01:17,906 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0062
+2026-12-11 19:01:37,026 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.710864, sigma=63.0265, noise_scale=0.0062
+2026-12-11 19:01:37,026 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.7108642832349878, sigma=63.02652454592268, noise_scale=0.0061549340376877626, status=ok, epsilon_gap=0.0
+2026-12-11 19:01:37,026 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.710864, σ=63.0265, noise_scale=0.0062
+2026-12-11 19:01:37,026 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0062
+2026-12-11 19:01:54,379 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:01:54,380 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:01:54,380 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:01:54,380 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:01:54,380 - INFO -   - Steps: 25 → 12
+2026-12-11 19:01:54,380 - INFO -   - Final noise scale: 0.0061 → 0.0042
+2026-12-11 19:01:54,380 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:02:01,652 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:02:01,652 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:02:01,652 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:02:01,652 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:02:01,652 - INFO -   - Steps: 25 → 12
+2026-12-11 19:02:01,652 - INFO -   - Final noise scale: 0.0062 → 0.0042
+2026-12-11 19:02:01,652 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:02:20,635 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:02:20,635 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:02:20,635 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:02:20,635 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:02:20,635 - INFO -   - Steps: 25 → 12
+2026-12-11 19:02:20,635 - INFO -   - Final noise scale: 0.0062 → 0.0042
+2026-12-11 19:02:20,635 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:04:54,262 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.450209, sigma=56.3248, noise_scale=0.0055
+2026-12-11 19:04:54,262 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4502088371070565, sigma=56.324831245920755, noise_scale=0.005500471801359449, status=ok, epsilon_gap=0.0
+2026-12-11 19:04:54,262 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.450209, σ=56.3248, noise_scale=0.0055
+2026-12-11 19:04:54,262 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0055
+2026-12-11 19:05:04,174 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.455820, sigma=57.0267, noise_scale=0.0056
+2026-12-11 19:05:04,175 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.45582016470064546, sigma=57.02668202474051, noise_scale=0.005569011916478565, status=ok, epsilon_gap=0.0
+2026-12-11 19:05:04,175 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.455820, σ=57.0267, noise_scale=0.0056
+2026-12-11 19:05:04,175 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 19:05:22,549 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.455820, sigma=57.0267, noise_scale=0.0056
+2026-12-11 19:05:22,549 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.45582016470064546, sigma=57.02668202474051, noise_scale=0.005569011916478565, status=ok, epsilon_gap=0.0
+2026-12-11 19:05:22,549 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.455820, σ=57.0267, noise_scale=0.0056
+2026-12-11 19:05:22,549 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0056
+2026-12-11 19:05:31,881 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:05:31,881 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:05:31,881 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:05:31,881 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:05:31,881 - INFO -   - Steps: 50 → 76
+2026-12-11 19:05:31,881 - INFO -   - Final noise scale: 0.0055 → 0.0068
+2026-12-11 19:05:42,157 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:05:42,157 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:05:42,157 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:05:42,157 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:05:42,157 - INFO -   - Steps: 50 → 76
+2026-12-11 19:05:42,157 - INFO -   - Final noise scale: 0.0056 → 0.0068
+2026-12-11 19:06:01,613 - INFO -   Feasible calibration: epochs=25, batch=815, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0105
+2026-12-11 19:06:01,614 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=815, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010493318864557776, status=ok, epsilon_gap=0.0
+2026-12-11 19:06:01,614 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=815, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0105
+2026-12-11 19:06:01,614 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=815, initial_noise_scale=0.0105
+2026-12-11 19:06:01,628 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:01,628 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:06:01,628 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:06:01,628 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:01,628 - INFO -   - Steps: 25 → 12
+2026-12-11 19:06:01,628 - INFO -   - Final noise scale: 0.0105 → 0.0073
+2026-12-11 19:06:01,628 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:06:01,631 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:01,631 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:06:01,631 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:06:01,631 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:01,631 - INFO -   - Steps: 50 → 76
+2026-12-11 19:06:01,631 - INFO -   - Final noise scale: 0.0056 → 0.0068
+2026-12-11 19:06:13,284 - INFO -   Feasible calibration: epochs=25, batch=815, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0105
+2026-12-11 19:06:13,284 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=815, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010493318864557776, status=ok, epsilon_gap=0.0
+2026-12-11 19:06:13,284 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=815, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0105
+2026-12-11 19:06:13,284 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=815, initial_noise_scale=0.0105
+2026-12-11 19:06:13,300 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:13,300 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:06:13,300 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:06:13,300 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:13,300 - INFO -   - Steps: 25 → 12
+2026-12-11 19:06:13,300 - INFO -   - Final noise scale: 0.0105 → 0.0073
+2026-12-11 19:06:13,300 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:06:14,011 - INFO -   Feasible calibration: epochs=25, batch=1765, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0048
+2026-12-11 19:06:14,012 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1765, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.004845356869470021, status=ok, epsilon_gap=0.0
+2026-12-11 19:06:14,012 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1765, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0048
+2026-12-11 19:06:14,012 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1765, initial_noise_scale=0.0048
+2026-12-11 19:06:14,025 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:14,025 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:06:14,025 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:06:14,025 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:14,025 - INFO -   - Steps: 25 → 12
+2026-12-11 19:06:14,025 - INFO -   - Final noise scale: 0.0048 → 0.0034
+2026-12-11 19:06:14,025 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:06:25,258 - INFO -   Feasible calibration: epochs=25, batch=1741, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0049
+2026-12-11 19:06:25,258 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1741, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.004912150990588505, status=ok, epsilon_gap=0.0
+2026-12-11 19:06:25,258 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1741, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0049
+2026-12-11 19:06:25,259 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1741, initial_noise_scale=0.0049
+2026-12-11 19:06:25,274 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:25,274 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:06:25,274 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:06:25,274 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:25,274 - INFO -   - Steps: 25 → 12
+2026-12-11 19:06:25,274 - INFO -   - Final noise scale: 0.0049 → 0.0034
+2026-12-11 19:06:25,274 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:06:33,448 - INFO -   Feasible calibration: epochs=25, batch=815, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0105
+2026-12-11 19:06:33,448 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=815, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010493318864557776, status=ok, epsilon_gap=0.0
+2026-12-11 19:06:33,448 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=815, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0105
+2026-12-11 19:06:33,448 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=815, initial_noise_scale=0.0105
+2026-12-11 19:06:33,463 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:33,463 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:06:33,463 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:06:33,463 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:33,463 - INFO -   - Steps: 25 → 12
+2026-12-11 19:06:33,463 - INFO -   - Final noise scale: 0.0105 → 0.0073
+2026-12-11 19:06:33,463 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:06:44,192 - INFO -   Feasible calibration: epochs=25, batch=1649, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0052
+2026-12-11 19:06:44,192 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1649, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005186206715957906, status=ok, epsilon_gap=0.0
+2026-12-11 19:06:44,192 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1649, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0052
+2026-12-11 19:06:44,192 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1649, initial_noise_scale=0.0052
+2026-12-11 19:06:44,207 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:06:44,207 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:06:44,207 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:06:44,207 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:06:44,207 - INFO -   - Steps: 25 → 12
+2026-12-11 19:06:44,207 - INFO -   - Final noise scale: 0.0052 → 0.0036
+2026-12-11 19:06:44,207 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:08:55,377 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.678146, sigma=60.1263, noise_scale=0.0059
+2026-12-11 19:08:55,377 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6781456953642384, sigma=60.12630437520329, noise_scale=0.005871709411640946, status=ok, epsilon_gap=0.0
+2026-12-11 19:08:55,377 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.678146, σ=60.1263, noise_scale=0.0059
+2026-12-11 19:08:55,377 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 19:09:08,948 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.704749, sigma=62.4844, noise_scale=0.0061
+2026-12-11 19:09:08,948 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.70474879559532, sigma=62.48443340031832, noise_scale=0.006101995449249837, status=ok, epsilon_gap=0.0
+2026-12-11 19:09:08,948 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.704749, σ=62.4844, noise_scale=0.0061
+2026-12-11 19:09:08,948 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0061
+2026-12-11 19:09:29,517 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.680851, sigma=60.3661, noise_scale=0.0059
+2026-12-11 19:09:29,517 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.6808510638297872, sigma=60.366107043192265, noise_scale=0.005895127640936745, status=ok, epsilon_gap=0.0
+2026-12-11 19:09:29,517 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.680851, σ=60.3661, noise_scale=0.0059
+2026-12-11 19:09:29,517 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 19:09:35,532 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:09:35,533 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:09:35,533 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:09:35,533 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:09:35,533 - INFO -   - Steps: 25 → 12
+2026-12-11 19:09:35,533 - INFO -   - Final noise scale: 0.0059 → 0.0040
+2026-12-11 19:09:35,533 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:09:47,366 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:09:47,366 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:09:47,366 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:09:47,366 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:09:47,366 - INFO -   - Steps: 25 → 12
+2026-12-11 19:09:47,366 - INFO -   - Final noise scale: 0.0061 → 0.0042
+2026-12-11 19:09:47,366 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:10:10,558 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:10:10,558 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:10:10,558 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:10:10,558 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:10:10,558 - INFO -   - Steps: 25 → 12
+2026-12-11 19:10:10,558 - INFO -   - Final noise scale: 0.0059 → 0.0040
+2026-12-11 19:10:10,558 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:10:19,427 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.440335, sigma=55.0899, noise_scale=0.0054
+2026-12-11 19:10:19,427 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4403354117394109, sigma=55.089893565851916, noise_scale=0.005379872418540227, status=ok, epsilon_gap=0.0
+2026-12-11 19:10:19,427 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.440335, σ=55.0899, noise_scale=0.0054
+2026-12-11 19:10:19,427 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0054
+2026-12-11 19:10:58,345 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:10:58,345 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:10:58,345 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:10:58,345 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:10:58,345 - INFO -   - Steps: 50 → 76
+2026-12-11 19:10:58,345 - INFO -   - Final noise scale: 0.0054 → 0.0066
+2026-12-11 19:11:34,145 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.444444, sigma=55.6038, noise_scale=0.0054
+2026-12-11 19:11:34,145 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4444444444444444, sigma=55.603838119955014, noise_scale=0.005430062316401857, status=ok, epsilon_gap=0.0
+2026-12-11 19:11:34,146 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.444444, σ=55.6038, noise_scale=0.0054
+2026-12-11 19:11:34,146 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0054
+2026-12-11 19:11:57,638 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.443386, sigma=55.4715, noise_scale=0.0054
+2026-12-11 19:11:57,638 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.4433860142888071, sigma=55.47145277254509, noise_scale=0.005417134059818857, status=ok, epsilon_gap=0.0
+2026-12-11 19:11:57,638 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.443386, σ=55.4715, noise_scale=0.0054
+2026-12-11 19:11:57,638 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0054
+2026-12-11 19:12:12,520 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:12:12,521 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:12:12,521 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:12:12,521 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:12:12,521 - INFO -   - Steps: 50 → 76
+2026-12-11 19:12:12,521 - INFO -   - Final noise scale: 0.0054 → 0.0067
+2026-12-11 19:12:36,254 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:12:36,254 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:12:36,254 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:12:36,254 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:12:36,254 - INFO -   - Steps: 50 → 76
+2026-12-11 19:12:36,254 - INFO -   - Final noise scale: 0.0054 → 0.0067
+2026-12-11 19:13:27,393 - INFO -   Feasible calibration: epochs=25, batch=786, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0109
+2026-12-11 19:13:27,393 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=786, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010880476939713215, status=ok, epsilon_gap=0.0
+2026-12-11 19:13:27,393 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=786, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0109
+2026-12-11 19:13:27,393 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=786, initial_noise_scale=0.0109
+2026-12-11 19:13:27,410 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:13:27,410 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:13:27,410 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:13:27,410 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:13:27,410 - INFO -   - Steps: 25 → 12
+2026-12-11 19:13:27,410 - INFO -   - Final noise scale: 0.0109 → 0.0075
+2026-12-11 19:13:27,410 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:13:34,649 - INFO -   Feasible calibration: epochs=25, batch=1456, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0059
+2026-12-11 19:13:34,649 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1456, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005873664062235293, status=ok, epsilon_gap=0.0
+2026-12-11 19:13:34,649 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1456, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0059
+2026-12-11 19:13:34,649 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1456, initial_noise_scale=0.0059
+2026-12-11 19:13:34,662 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:13:34,663 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:13:34,663 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:13:34,663 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:13:34,663 - INFO -   - Steps: 25 → 12
+2026-12-11 19:13:34,663 - INFO -   - Final noise scale: 0.0059 → 0.0041
+2026-12-11 19:13:34,663 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:13:46,147 - INFO -   Feasible calibration: epochs=25, batch=786, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0109
+2026-12-11 19:13:46,148 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=786, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010880476939713215, status=ok, epsilon_gap=0.0
+2026-12-11 19:13:46,148 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=786, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0109
+2026-12-11 19:13:46,148 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=786, initial_noise_scale=0.0109
+2026-12-11 19:13:46,163 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:13:46,163 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:13:46,163 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:13:46,163 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:13:46,163 - INFO -   - Steps: 25 → 12
+2026-12-11 19:13:46,163 - INFO -   - Final noise scale: 0.0109 → 0.0075
+2026-12-11 19:13:46,163 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:13:53,372 - INFO -   Feasible calibration: epochs=25, batch=1456, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0059
+2026-12-11 19:13:53,372 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1456, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005873664062235293, status=ok, epsilon_gap=0.0
+2026-12-11 19:13:53,372 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1456, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0059
+2026-12-11 19:13:53,372 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1456, initial_noise_scale=0.0059
+2026-12-11 19:13:53,386 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:13:53,386 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:13:53,386 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:13:53,386 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:13:53,386 - INFO -   - Steps: 25 → 12
+2026-12-11 19:13:53,386 - INFO -   - Final noise scale: 0.0059 → 0.0041
+2026-12-11 19:13:53,387 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:13:59,057 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.801879, sigma=71.0944, noise_scale=0.0069
+2026-12-11 19:13:59,057 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.8018794048551292, sigma=71.09440866020634, noise_scale=0.0069428133457232755, status=ok, epsilon_gap=0.0
+2026-12-11 19:13:59,057 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.801879, σ=71.0944, noise_scale=0.0069
+2026-12-11 19:13:59,057 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0069
+2026-12-11 19:14:11,663 - INFO -   Feasible calibration: epochs=25, batch=786, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0109
+2026-12-11 19:14:11,663 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=786, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.010880476939713215, status=ok, epsilon_gap=0.0
+2026-12-11 19:14:11,663 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=786, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0109
+2026-12-11 19:14:11,663 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=786, initial_noise_scale=0.0109
+2026-12-11 19:14:11,681 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:14:11,682 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:14:11,682 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:14:11,682 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:14:11,682 - INFO -   - Steps: 25 → 12
+2026-12-11 19:14:11,682 - INFO -   - Final noise scale: 0.0109 → 0.0075
+2026-12-11 19:14:11,682 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:14:17,945 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.801879, sigma=71.0944, noise_scale=0.0069
+2026-12-11 19:14:17,945 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.8018794048551292, sigma=71.09440866020634, noise_scale=0.0069428133457232755, status=ok, epsilon_gap=0.0
+2026-12-11 19:14:17,945 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.801879, σ=71.0944, noise_scale=0.0069
+2026-12-11 19:14:17,945 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0069
+2026-12-11 19:14:18,785 - INFO -   Feasible calibration: epochs=25, batch=1456, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0059
+2026-12-11 19:14:18,785 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1456, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.005873664062235293, status=ok, epsilon_gap=0.0
+2026-12-11 19:14:18,785 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1456, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0059
+2026-12-11 19:14:18,785 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1456, initial_noise_scale=0.0059
+2026-12-11 19:14:18,800 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:14:18,801 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:14:18,801 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:14:18,801 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:14:18,801 - INFO -   - Steps: 25 → 12
+2026-12-11 19:14:18,801 - INFO -   - Final noise scale: 0.0059 → 0.0041
+2026-12-11 19:14:18,801 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:14:43,427 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.801879, sigma=71.0944, noise_scale=0.0069
+2026-12-11 19:14:43,427 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.8018794048551292, sigma=71.09440866020634, noise_scale=0.0069428133457232755, status=ok, epsilon_gap=0.0
+2026-12-11 19:14:43,427 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.801879, σ=71.0944, noise_scale=0.0069
+2026-12-11 19:14:43,427 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0069
+2026-12-11 19:14:45,488 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:14:45,488 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:14:45,488 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:14:45,488 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:14:45,488 - INFO -   - Steps: 25 → 12
+2026-12-11 19:14:45,488 - INFO -   - Final noise scale: 0.0069 → 0.0048
+2026-12-11 19:14:45,488 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:15:03,545 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:15:03,545 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:15:03,545 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:15:03,545 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:15:03,545 - INFO -   - Steps: 25 → 12
+2026-12-11 19:15:03,545 - INFO -   - Final noise scale: 0.0069 → 0.0048
+2026-12-11 19:15:03,545 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:15:29,341 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:15:29,341 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:15:29,341 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:15:29,341 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:15:29,341 - INFO -   - Steps: 25 → 12
+2026-12-11 19:15:29,341 - INFO -   - Final noise scale: 0.0069 → 0.0048
+2026-12-11 19:15:29,341 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:17:40,210 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.481996, sigma=60.3007, noise_scale=0.0059
+2026-12-11 19:17:40,210 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.481995763709108, sigma=60.30068618952179, noise_scale=0.005888738885695488, status=ok, epsilon_gap=0.0
+2026-12-11 19:17:40,210 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.481996, σ=60.3007, noise_scale=0.0059
+2026-12-11 19:17:40,210 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 19:17:56,289 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.481996, sigma=60.3007, noise_scale=0.0059
+2026-12-11 19:17:56,289 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.481995763709108, sigma=60.30068618952179, noise_scale=0.005888738885695488, status=ok, epsilon_gap=0.0
+2026-12-11 19:17:56,289 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.481996, σ=60.3007, noise_scale=0.0059
+2026-12-11 19:17:56,289 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 19:18:15,064 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:18:15,064 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:18:15,064 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:18:15,064 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:18:15,064 - INFO -   - Steps: 50 → 76
+2026-12-11 19:18:15,064 - INFO -   - Final noise scale: 0.0059 → 0.0072
+2026-12-11 19:18:19,228 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=50, q=0.481996, sigma=60.3007, noise_scale=0.0059
+2026-12-11 19:18:19,228 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=50, q=0.481995763709108, sigma=60.30068618952179, noise_scale=0.005888738885695488, status=ok, epsilon_gap=0.0
+2026-12-11 19:18:19,228 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=50, q=0.481996, σ=60.3007, noise_scale=0.0059
+2026-12-11 19:18:19,228 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0059
+2026-12-11 19:18:31,194 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:18:31,195 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:18:31,195 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:18:31,195 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:18:31,195 - INFO -   - Steps: 50 → 76
+2026-12-11 19:18:31,195 - INFO -   - Final noise scale: 0.0059 → 0.0072
+2026-12-11 19:18:53,528 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:18:53,528 - INFO -   - Epochs: 25 → 38
+2026-12-11 19:18:53,528 - INFO -   - Burn-in: 10 → 15
+2026-12-11 19:18:53,528 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:18:53,528 - INFO -   - Steps: 50 → 76
+2026-12-11 19:18:53,528 - INFO -   - Final noise scale: 0.0059 → 0.0072
+2026-12-11 19:19:44,186 - INFO -   Feasible calibration: epochs=25, batch=727, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0118
+2026-12-11 19:19:44,187 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=727, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.011763486760130107, status=ok, epsilon_gap=0.0
+2026-12-11 19:19:44,187 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=727, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0118
+2026-12-11 19:19:44,187 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=727, initial_noise_scale=0.0118
+2026-12-11 19:19:44,200 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:19:44,200 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:19:44,200 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:19:44,200 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:19:44,200 - INFO -   - Steps: 25 → 12
+2026-12-11 19:19:44,200 - INFO -   - Final noise scale: 0.0118 → 0.0081
+2026-12-11 19:19:44,200 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:19:50,070 - INFO -   Feasible calibration: epochs=25, batch=1416, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0060
+2026-12-11 19:19:50,070 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1416, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.0060395867758577595, status=ok, epsilon_gap=0.0
+2026-12-11 19:19:50,070 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1416, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0060
+2026-12-11 19:19:50,070 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1416, initial_noise_scale=0.0060
+2026-12-11 19:19:50,081 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:19:50,081 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:19:50,081 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:19:50,082 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:19:50,082 - INFO -   - Steps: 25 → 12
+2026-12-11 19:19:50,082 - INFO -   - Final noise scale: 0.0060 → 0.0042
+2026-12-11 19:19:50,082 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:19:55,279 - INFO -   Feasible calibration: epochs=25, batch=727, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0118
+2026-12-11 19:19:55,279 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=727, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.011763486760130107, status=ok, epsilon_gap=0.0
+2026-12-11 19:19:55,279 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=727, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0118
+2026-12-11 19:19:55,279 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=727, initial_noise_scale=0.0118
+2026-12-11 19:19:55,292 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:19:55,292 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:19:55,292 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:19:55,292 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:19:55,292 - INFO -   - Steps: 25 → 12
+2026-12-11 19:19:55,292 - INFO -   - Final noise scale: 0.0118 → 0.0081
+2026-12-11 19:19:55,292 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:20:01,121 - INFO -   Feasible calibration: epochs=25, batch=1418, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0060
+2026-12-11 19:20:01,121 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1418, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.006031068317781796, status=ok, epsilon_gap=0.0
+2026-12-11 19:20:01,121 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1418, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0060
+2026-12-11 19:20:01,121 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1418, initial_noise_scale=0.0060
+2026-12-11 19:20:01,133 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:20:01,133 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:20:01,133 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:20:01,133 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:20:01,133 - INFO -   - Steps: 25 → 12
+2026-12-11 19:20:01,133 - INFO -   - Final noise scale: 0.0060 → 0.0042
+2026-12-11 19:20:01,133 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:20:08,301 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.832182, sigma=73.7806, noise_scale=0.0072
+2026-12-11 19:20:08,301 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.8321820398212109, sigma=73.78057378220406, noise_scale=0.007205134158418365, status=ok, epsilon_gap=0.0
+2026-12-11 19:20:08,301 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.832182, σ=73.7806, noise_scale=0.0072
+2026-12-11 19:20:08,301 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0072
+2026-12-11 19:20:16,843 - INFO -   Feasible calibration: epochs=25, batch=727, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0118
+2026-12-11 19:20:16,843 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=727, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.011763486760130107, status=ok, epsilon_gap=0.0
+2026-12-11 19:20:16,843 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=727, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0118
+2026-12-11 19:20:16,843 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=727, initial_noise_scale=0.0118
+2026-12-11 19:20:16,854 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:20:16,854 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:20:16,854 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:20:16,854 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:20:16,854 - INFO -   - Steps: 25 → 12
+2026-12-11 19:20:16,854 - INFO -   - Final noise scale: 0.0118 → 0.0081
+2026-12-11 19:20:16,854 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:20:20,408 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.842452, sigma=74.6911, noise_scale=0.0073
+2026-12-11 19:20:20,408 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.8424516659810778, sigma=74.69107090852077, noise_scale=0.007294049893410232, status=ok, epsilon_gap=0.0
+2026-12-11 19:20:20,408 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.842452, σ=74.6911, noise_scale=0.0073
+2026-12-11 19:20:20,408 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0073
+2026-12-11 19:20:22,639 - INFO -   Feasible calibration: epochs=25, batch=1416, steps=25, q=1.000000, sigma=42.7603, noise_scale=0.0060
+2026-12-11 19:20:22,639 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=1416, steps=25, q=1.0, sigma=42.76027437307293, noise_scale=0.0060395867758577595, status=ok, epsilon_gap=0.0
+2026-12-11 19:20:22,639 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=1416, steps=25, q=1.000000, σ=42.7603, noise_scale=0.0060
+2026-12-11 19:20:22,639 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=1416, initial_noise_scale=0.0060
+2026-12-11 19:20:22,651 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:20:22,651 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:20:22,651 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:20:22,651 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:20:22,651 - INFO -   - Steps: 25 → 12
+2026-12-11 19:20:22,651 - INFO -   - Final noise scale: 0.0060 → 0.0042
+2026-12-11 19:20:22,651 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:20:41,323 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.832182, sigma=73.7806, noise_scale=0.0072
+2026-12-11 19:20:41,323 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.8321820398212109, sigma=73.78057378220406, noise_scale=0.007205134158418365, status=ok, epsilon_gap=0.0
+2026-12-11 19:20:41,323 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.832182, σ=73.7806, noise_scale=0.0072
+2026-12-11 19:20:41,323 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0072
+2026-12-11 19:20:43,436 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:20:43,437 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:20:43,437 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:20:43,437 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:20:43,437 - INFO -   - Steps: 25 → 12
+2026-12-11 19:20:43,437 - INFO -   - Final noise scale: 0.0072 → 0.0049
+2026-12-11 19:20:43,437 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:20:58,142 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:20:58,142 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:20:58,142 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:20:58,142 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:20:58,142 - INFO -   - Steps: 25 → 12
+2026-12-11 19:20:58,142 - INFO -   - Final noise scale: 0.0073 → 0.0050
+2026-12-11 19:20:58,142 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:21:16,201 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:21:16,201 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:21:16,201 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:21:16,201 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:21:16,201 - INFO -   - Steps: 25 → 12
+2026-12-11 19:21:16,201 - INFO -   - Final noise scale: 0.0072 → 0.0049
+2026-12-11 19:21:16,201 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:23:07,395 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.506555, sigma=44.9170, noise_scale=0.0044
+2026-12-11 19:23:07,395 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.5065545387088796, sigma=44.91700124958347, noise_scale=0.004386425903279636, status=ok, epsilon_gap=0.0
+2026-12-11 19:23:07,395 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.506555, σ=44.9170, noise_scale=0.0044
+2026-12-11 19:23:07,395 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0044
+2026-12-11 19:23:18,615 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.544536, sigma=48.2834, noise_scale=0.0047
+2026-12-11 19:23:18,615 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.5445360276522202, sigma=48.28342241694447, noise_scale=0.004715177970404733, status=ok, epsilon_gap=0.0
+2026-12-11 19:23:18,615 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.544536, σ=48.2834, noise_scale=0.0047
+2026-12-11 19:23:18,615 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0047
+2026-12-11 19:23:37,534 - INFO -   Feasible calibration: epochs=25, batch=2048, steps=25, q=0.506555, sigma=44.9170, noise_scale=0.0044
+2026-12-11 19:23:37,535 - INFO - Best calibration attempt tried: feasible=True, epochs=25, batch=2048, steps=25, q=0.5065545387088796, sigma=44.91700124958347, noise_scale=0.004386425903279636, status=ok, epsilon_gap=0.0
+2026-12-11 19:23:37,535 - INFO - DP-SGD selected config: ε=0.2962962962962963, δ=0.0007407407407407408, epochs=25, batch=2048, steps=25, q=0.506555, σ=44.9170, noise_scale=0.0044
+2026-12-11 19:23:37,535 - INFO - Starting utility-guided DP calibration search from epochs=25, batch=2048, initial_noise_scale=0.0044
+2026-12-11 19:23:38,637 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:23:38,637 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:23:38,637 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:23:38,637 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:23:38,637 - INFO -   - Steps: 25 → 12
+2026-12-11 19:23:38,637 - INFO -   - Final noise scale: 0.0044 → 0.0030
+2026-12-11 19:23:38,637 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:23:49,965 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:23:49,965 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:23:49,965 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:23:49,965 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:23:49,965 - INFO -   - Steps: 25 → 12
+2026-12-11 19:23:49,965 - INFO -   - Final noise scale: 0.0047 → 0.0032
+2026-12-11 19:23:49,965 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.
+2026-12-11 19:24:08,154 - INFO - Final adaptive parameters (utility-guided):
+2026-12-11 19:24:08,154 - INFO -   - Epochs: 25 → 12
+2026-12-11 19:24:08,154 - INFO -   - Burn-in: 10 → 5
+2026-12-11 19:24:08,154 - INFO -   - Learning rate: 10.000 → 10.000
+2026-12-11 19:24:08,154 - INFO -   - Steps: 25 → 12
+2026-12-11 19:24:08,154 - INFO -   - Final noise scale: 0.0044 → 0.0030
+2026-12-11 19:24:08,154 - INFO -   ⚠️  WARNING: Total steps (12) < 10×d (30); may be insufficient for d=3-dimensional estimation.

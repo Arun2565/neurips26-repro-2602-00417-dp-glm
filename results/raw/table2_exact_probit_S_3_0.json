@@ -1,0 +1,782 @@
+{
+  "tag": "table2_exact",
+  "upstream_commit": "d9c93e118cfd9e60f9f3c09285eb99b3ae29dde3",
+  "config": {
+    "full_norm": true,
+    "seed": 109832,
+    "model": "Probit",
+    "theta_dim": 3,
+    "num_arms": 20,
+    "theta_norm": 3.0,
+    "horizon_length": 5000
+  },
+  "delta": 0.02,
+  "zeta": 0.02,
+  "epsilon_arr": [
+    4,
+    6,
+    8
+  ],
+  "num_trials": 10,
+  "rs_lmbda_override": null,
+  "kappa": 222.147513394731,
+  "kappa_star": 2.5066282747719297,
+  "theta_true": [
+    0.443124067030218,
+    2.7398862636413375,
+    1.138711694647997
+  ],
+  "total_elapsed_sec": 3944.33,
+  "algorithms": {
+    "RS-GLinUCB": {
+      "mean_cumulative_regret": 187.18480142656122,
+      "std_cumulative_regret": 28.31212859963895,
+      "min_cumulative_regret": 157.53685355437918,
+      "max_cumulative_regret": 238.50716939832844,
+      "per_trial_cumulative_regret": [
+        173.36038153399775,
+        201.46038317942387,
+        181.81318232020564,
+        170.66545237040893,
+        238.50716939832844,
+        157.53685355437918,
+        177.4934827427482,
+        234.01531853896455,
+        171.59090755997843,
+        165.40488306717714
+      ]
+    },
+    "GLM-UCB (Filippi et al. 2010)": {
+      "mean_cumulative_regret": 2323.064175886286,
+      "std_cumulative_regret": 3.8260542329063876,
+      "min_cumulative_regret": 2316.7163863432843,
+      "max_cumulative_regret": 2328.8875955687136,
+      "per_trial_cumulative_regret": [
+        2323.2090555065415,
+        2322.491954211499,
+        2321.4322611261723,
+        2319.927132571129,
+        2319.540048781655,
+        2326.847098758525,
+        2327.028592515915,
+        2324.561633479424,
+        2316.7163863432843,
+        2328.8875955687136
+      ]
+    },
+    "GLOC (Jun et al. 2017)": {
+      "mean_cumulative_regret": 1346.5858145450009,
+      "std_cumulative_regret": 27.27121350171576,
+      "min_cumulative_regret": 1295.6311284144695,
+      "max_cumulative_regret": 1385.2026058828944,
+      "per_trial_cumulative_regret": [
+        1333.8184464734866,
+        1373.4630066131383,
+        1344.689152939889,
+        1340.8232727688173,
+        1313.409392378173,
+        1352.668011785437,
+        1364.0973614017942,
+        1385.2026058828944,
+        1362.0557667919093,
+        1295.6311284144695
+      ]
+    },
+    "Private-GLM (\u03b5=4)": {
+      "mean_cumulative_regret": 744.0467654597112,
+      "std_cumulative_regret": 19.55205091449102,
+      "min_cumulative_regret": 711.2025133993493,
+      "max_cumulative_regret": 776.801415660433,
+      "per_trial_cumulative_regret": [
+        743.1644340238269,
+        750.6076311898814,
+        718.0968038754085,
+        776.801415660433,
+        757.2883535439081,
+        753.4030919409518,
+        711.2025133993493,
+        741.9262946063997,
+        756.3239666504435,
+        731.6531497065107
+      ]
+    },
+    "Private-GLM (\u03b5=6)": {
+      "mean_cumulative_regret": 559.0371811179544,
+      "std_cumulative_regret": 43.62692563237158,
+      "min_cumulative_regret": 466.9145177495313,
+      "max_cumulative_regret": 620.5109066812335,
+      "per_trial_cumulative_regret": [
+        572.7957400622319,
+        521.2421012507585,
+        590.0689071050679,
+        620.5109066812335,
+        567.3910104394973,
+        525.4955669873806,
+        561.3805601937247,
+        466.9145177495313,
+        581.2655919285907,
+        583.3069087815286
+      ]
+    },
+    "Private-GLM (\u03b5=8)": {
+      "mean_cumulative_regret": 452.59884679103317,
+      "std_cumulative_regret": 30.268757063001758,
+      "min_cumulative_regret": 398.91764770968234,
+      "max_cumulative_regret": 500.364755356258,
+      "per_trial_cumulative_regret": [
+        457.72750291721786,
+        435.9240557916497,
+        500.364755356258,
+        473.3719113227429,
+        488.524247915509,
+        449.5324493277666,
+        457.90730512420356,
+        440.752520272919,
+        422.9660721723819,
+        398.91764770968234
+      ]
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "elapsed_sec": 400.929,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 173.36038153399775,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2323.2090555065415
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1333.8184464734866
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 743.1644340238269,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.648714139974668
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 572.7957400622319,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.0029676676243726
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 457.72750291721786,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.6220025161825173
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "elapsed_sec": 357.148,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 201.46038317942387,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2322.491954211499
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1373.4630066131383
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 750.6076311898814,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.726040138681199
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 521.2421012507585,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.9920299004141326
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 435.9240557916497,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.461026405357667
+        }
+      }
+    },
+    {
+      "trial": 3,
+      "elapsed_sec": 325.432,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 181.81318232020564,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2321.4322611261723
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1344.689152939889
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 718.0968038754085,
+          "counter1": 0,
+          "counter2": 2,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.0689726226347993
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 590.0689071050679,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.9839789530464755
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 500.364755356258,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.5402919833157354
+        }
+      }
+    },
+    {
+      "trial": 4,
+      "elapsed_sec": 464.153,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 170.66545237040893,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2319.927132571129
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1340.8232727688173
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 776.801415660433,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.5674211302471903
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 620.5109066812335,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.9733624935588314
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 473.3719113227429,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.537346463836159
+        }
+      }
+    },
+    {
+      "trial": 5,
+      "elapsed_sec": 383.715,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 238.50716939832844,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2319.540048781655
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1313.409392378173
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 757.2883535439081,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.633389294301285
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 567.3910104394973,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.0403855927924943
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 488.524247915509,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.64697071662719
+        }
+      }
+    },
+    {
+      "trial": 6,
+      "elapsed_sec": 471.245,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 157.53685355437918,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2326.847098758525
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1352.668011785437
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 753.4030919409518,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.5200616545111925
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 525.4955669873806,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.988940543509229
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 449.5324493277666,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.707446462325966
+        }
+      }
+    },
+    {
+      "trial": 7,
+      "elapsed_sec": 412.257,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 177.4934827427482,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2327.028592515915
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1364.0973614017942
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 711.2025133993493,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.585417440060967
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 561.3805601937247,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.95145206741532
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 457.90730512420356,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.5484884581897793
+        }
+      }
+    },
+    {
+      "trial": 8,
+      "elapsed_sec": 458.537,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 234.01531853896455,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2324.561633479424
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1385.2026058828944
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 741.9262946063997,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.5286546408650095
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 466.9145177495313,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.559451571712044
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 440.752520272919,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.508380516546702
+        }
+      }
+    },
+    {
+      "trial": 9,
+      "elapsed_sec": 366.937,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 171.59090755997843,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2316.7163863432843
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1362.0557667919093
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 756.3239666504435,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.4782258966864834
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 581.2655919285907,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.86045834694283
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 422.9660721723819,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.48663993282913
+        }
+      }
+    },
+    {
+      "trial": 10,
+      "elapsed_sec": 303.969,
+      "algorithms": {
+        "RS-GLinUCB": {
+          "cumulative_regret": 165.40488306717714,
+          "counter1": 204,
+          "counter2": 1,
+          "lmbda": 0.5,
+          "warmup_threshold": 0.01667227171308752
+        },
+        "GLM-UCB (Filippi et al. 2010)": {
+          "cumulative_regret": 2328.8875955687136
+        },
+        "GLOC (Jun et al. 2017)": {
+          "cumulative_regret": 1295.6311284144695
+        },
+        "Private-GLM (\u03b5=4)": {
+          "cumulative_regret": 731.6531497065107,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 8,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 232.80627248623063,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.32851902212401
+        },
+        "Private-GLM (\u03b5=6)": {
+          "cumulative_regret": 583.3069087815286,
+          "counter1": 0,
+          "counter2": 3,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 165.56581457596025,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 3.0235532738132522
+        },
+        "Private-GLM (\u03b5=8)": {
+          "cumulative_regret": 398.91764770968234,
+          "counter1": 0,
+          "counter2": 4,
+          "count1_cutoff": 95,
+          "count2_cutoff": 9,
+          "thresh1_cross": false,
+          "thresh2_cross": false,
+          "lmbda": 131.9455856208251,
+          "warmup_threshold": 0.01667227171308752,
+          "gamma": 18.31908396494755,
+          "beta": 24.42544528659673,
+          "theta_hat_w_norm": 0.0,
+          "theta_hat_tau_norm": 2.949095482280727
+        }
+      }
+    }
+  ]
+}

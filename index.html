@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeurIPS 2026 Repro · DP Contextual Bandits (arXiv:2602.00417)</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --ok: #15803d;
+      --ok-soft: #dcfce7;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #f8fafc;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.14); color: #f8fafc;
+    }
+    .badge.verified { background: #16a34a; color: #fff; }
+    h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.02em; }
+    header p { margin: 0; color: #cbd5e1; max-width: 820px; font-size: 15px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .btn {
+      display: inline-block; text-decoration: none; font-size: 13px; font-weight: 600;
+      padding: 8px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.28);
+      color: #fff; background: rgba(255,255,255,0.1);
+    }
+    .btn.primary { background: #38bdf8; color: #0f172a; border-color: #38bdf8; }
+    .btn:hover { opacity: 0.92; }
+    .grid-kpi {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px; margin-bottom: 24px;
+    }
+    .kpi {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .kpi .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+    .kpi .val { font-size: 24px; font-weight: 700; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+    .kpi .sub { font-size: 12.5px; color: var(--muted); }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 22px 24px; margin-bottom: 20px;
+    }
+    h2 { margin: 0 0 6px; font-size: 19px; letter-spacing: -0.01em; }
+    .lead { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab {
+      border: 1px solid var(--border); background: #f1f5f9; color: var(--ink);
+      padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+    th, td { text-align: right; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #f8fafc; font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; }
+    tr.highlight td { background: #f0f9ff; font-weight: 600; }
+    .exact { color: var(--ok); font-family: var(--mono); font-weight: 600; }
+    .near { color: #0369a1; font-family: var(--mono); }
+    .chart-box { position: relative; height: 340px; }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+    .finding {
+      border-left: 4px solid var(--accent); background: var(--accent-soft);
+      padding: 12px 14px; border-radius: 0 10px 10px 0; font-size: 13.5px;
+    }
+    .finding.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+    .finding strong { display: block; margin-bottom: 4px; }
+    .fig-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .fig-grid img { width: 100%; border-radius: 10px; border: 1px solid var(--border); background: #fff; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge-row">
+        <span class="badge verified">VERDICT: VERIFIED</span>
+        <span class="badge">arXiv:2602.00417v2 · Table 2</span>
+        <span class="badge">10 Trials · T = 5000 · $0 Local CPU</span>
+        <span class="badge">Gate: 210/210 Rows Passed</span>
+      </div>
+      <h1>Shuffle &amp; Joint Differential Privacy for Generalized Linear Contextual Bandits</h1>
+      <p>Full 10-trial reproduction of Table 2 (probit bandits, d = 3, K = 20, T = 5000, δ = 0.02) using the unmodified pinned author code (<code>d9c93e1</code>), with run-to-run uncertainty intervals and a code-vs-paper mechanism audit.</p>
+      <div class="links">
+        <a class="btn primary" href="https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-workflow-2602-00417-dp-glm" target="_blank" rel="noopener">Launch Live gr.Workflow App →</a>
+        <a class="btn" href="https://huggingface.co/datasets/Arunvarma2565/dp-glm-bandit-benchmark" target="_blank" rel="noopener">Open Artifact Dataset</a>
+        <a class="btn" href="README.md">Read Full Report (README.md)</a>
+        <a class="btn" href="results/summary.json">summary.json</a>
+        <a class="btn" href="results/table2_comparison.csv">table2_comparison.csv</a>
+        <a class="btn" href="https://huggingface.co/datasets/Arunvarma2565/neurips26-trace-2602-00417-dp-glm" target="_blank" rel="noopener">Agent Trace Dataset</a>
+      </div>
+    </header>
+
+    <div class="grid-kpi">
+      <div class="kpi">
+        <div class="label">Exact Matches (≤ 0.01 diff)</div>
+        <div class="val">12 / 18 cells</div>
+        <div class="sub">All 9 Private-GLM cells within ≤ 0.30 regret</div>
+      </div>
+      <div class="kpi">
+        <div class="label">κ-Growth (18.39 → 222.15)</div>
+        <div class="val">+6.4% vs +250%</div>
+        <div class="sub">Private-GLM (ε=8) stays flat; GLOC blows up 3.5×</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Gap at κ = 222.15 (S = 3.0)</div>
+        <div class="val">894 regret (&gt;30 SD)</div>
+        <div class="sub">Private-GLM (ε=8) beats GLOC 10/10 trials (p &lt; 10⁻¹²)</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Audit Discovery</div>
+        <div class="val">0 / 90 warmup runs</div>
+        <div class="sub">Counter1 = 0 in all Private-GLM Table 2 runs (1/λ &lt; τ)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Interactive Table 2 Explorer (Paper vs. 10-Trial Reproduction)</h2>
+      <p class="lead">Toggle between the κ-scaling chart and the full side-by-side table with reproduced standard deviations and 95% confidence intervals (the paper reported 10-trial means only).</p>
+      <div class="tabs">
+        <button class="tab active" onclick="showChart('kappa', this)">κ-Scaling (S = 2.0 → 3.0)</button>
+        <button class="tab" onclick="showChart('s3', this)">High-κ Breakdown (κ = 222.15)</button>
+        <button class="tab" onclick="showChart('audit', this)">Pre-Fix Stale .txt vs. Paper Table 2</button>
+      </div>
+      <div class="chart-box"><canvas id="mainChart"></canvas></div>
+    </div>
+
+    <div class="card">
+      <h2>Complete Table 2 Scorecard (d = 3, K = 20, T = 5000, δ = 0.02, 10 runs)</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Algorithm</th>
+              <th>S=2.0 Paper</th>
+              <th>S=2.0 Ours (Mean ± SD)</th>
+              <th>Δ</th>
+              <th>S=2.5 Paper</th>
+              <th>S=2.5 Ours (Mean ± SD)</th>
+              <th>Δ</th>
+              <th>S=3.0 Paper</th>
+              <th>S=3.0 Ours (Mean ± SD)</th>
+              <th>Δ</th>
+              <th>S=2→3</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>GLM-UCB (Filippi et al. 2010)</td>
+              <td>1400.27</td><td>1400.27 ± 6.15</td><td class="exact">0.00</td>
+              <td>1943.23</td><td>1943.23 ± 5.71</td><td class="exact">0.00</td>
+              <td>2323.06</td><td>2323.06 ± 3.83</td><td class="exact">0.00</td>
+              <td>+65.9%</td>
+            </tr>
+            <tr>
+              <td>GLOC (Jun et al. 2017)</td>
+              <td>384.68</td><td>384.68 ± 9.86</td><td class="exact">0.00</td>
+              <td>631.60</td><td>631.60 ± 13.56</td><td class="exact">0.00</td>
+              <td>1346.59</td><td>1346.59 ± 27.27</td><td class="exact">0.00</td>
+              <td>+250.1%</td>
+            </tr>
+            <tr class="highlight">
+              <td>Private-GLM (ours, ε = 4)</td>
+              <td>674.17</td><td>673.96 ± 17.05</td><td class="near">-0.21</td>
+              <td>721.26</td><td>721.04 ± 18.76</td><td class="near">-0.22</td>
+              <td>744.35</td><td>744.05 ± 19.55</td><td class="near">-0.30</td>
+              <td>+10.4%</td>
+            </tr>
+            <tr class="highlight">
+              <td>Private-GLM (ours, ε = 6)</td>
+              <td>516.58</td><td>516.58 ± 38.07</td><td class="exact">0.00</td>
+              <td>546.97</td><td>546.97 ± 40.61</td><td class="exact">0.00</td>
+              <td>559.04</td><td>559.04 ± 43.63</td><td class="exact">0.00</td>
+              <td>+8.2%</td>
+            </tr>
+            <tr class="highlight">
+              <td>Private-GLM (ours, ε = 8)</td>
+              <td>425.53</td><td>425.53 ± 26.37</td><td class="exact">0.00</td>
+              <td>445.27</td><td>445.27 ± 29.43</td><td class="exact">0.00</td>
+              <td>452.60</td><td>452.60 ± 30.27</td><td class="exact">0.00</td>
+              <td>+6.4%</td>
+            </tr>
+            <tr>
+              <td>RS-GLinUCB (Sawarni et al. 2024)</td>
+              <td>289.69</td><td>290.37 ± 244.79</td><td class="near">+0.68</td>
+              <td>170.10</td><td>170.40 ± 63.60</td><td class="near">+0.30</td>
+              <td>200.62</td><td>187.18 ± 28.31</td><td class="near">-13.44</td>
+              <td>-35.5%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Code-vs-Paper Scientific Audit Findings</h2>
+      <div class="two-col">
+        <div class="finding warn">
+          <strong>1. Criterion I Warmup Collapse (90 / 90 Private-GLM runs)</strong>
+          Because privacy regularization sets <code>λ ∈ [131.95, 232.81]</code>, unit-ball arms satisfy <code>‖x‖²_{V⁻¹} ≤ 1/λ ≤ 0.0076</code> — always 2.2× to 105× below <code>warmup_threshold</code> (<code>0.0167–0.453</code>). Thus <code>Counter1 = 0</code> in every trial, <code>θ̂_w ≡ 0</code>, and all learning comes from 2–4 Criterion II DP-SGD switches.
+        </div>
+        <div class="finding">
+          <strong>2. Stale Upstream Text Table vs. Fixed Binary Tree</strong>
+          Commit <code>d9c93e1</code> fixed a right-child indexing bug in <code>BinaryTreeMechanism.query()</code> and Paper Table 2 uses those post-fix runs. However, committed <code>regret_output_table_probit.txt</code> still contains pre-fix <code>ab8fd16</code> numbers (~300–385), ~33–48% lower than Table 2.
+        </div>
+        <div class="finding">
+          <strong>3. RS-GLinUCB Regularization Control (λ = 0.5 vs. 31.08)</strong>
+          Interactive notebook Cell 4 printed <code>λ = 31.08</code>, while pinned <code>rs_glinucb.py</code> uses <code>λ = 0.5</code>. Our 10-trial control confirms <code>λ = 0.5</code> reproduces Table 2, whereas <code>λ = 31.08</code> stalls on 3/10 trials at S=2.0 (840.3 ± 925.0).
+        </div>
+        <div class="finding">
+          <strong>4. Disjoint-Set Deviation &amp; Algorithm 1 Scope</strong>
+          <code>private_rs_glinucb.py</code> appends warmup rounds to both <code>warm_up_X</code> and <code>non_warm_up_X</code> (deviating from Lemma J.7's disjoint split whenever <code>Counter1 &gt; 0</code>) and scores arms with <code>(θ̂_w + θ̂_τ)/2</code>. Algorithm 1 (Shuffle-DP) has no code upstream.
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Publication Figures (Regenerated from Raw Records)</h2>
+      <div class="fig-grid">
+        <img src="figures/fig1_kappa_scaling.png" alt="Figure 1: Kappa scaling and per-trial spread at kappa=222.15" />
+        <img src="figures/fig2_regret_trajectories.png" alt="Figure 2: Cumulative regret trajectories over T=5000 rounds" />
+        <img src="figures/fig3_warmup_audit.png" alt="Figure 3: Warmup collapse and pre-fix binary-tree audit" />
+      </div>
+    </div>
+
+    <footer>
+      Reproduced for the Hugging Face ML Intern NeurIPS 2026 Challenge ·
+      <a href="coverage.md">coverage.md</a> · <a href="results/gate.json">gate.json</a> · <a href="decisions.md">decisions.md</a>
+    </footer>
+  </div>
+
+  <script>
+    const ctx = document.getElementById('mainChart').getContext('2d');
+    let chart;
+
+    const configs = {
+      kappa: {
+        type: 'line',
+        data: {
+          labels: ['S = 2.0 (κ = 18.39)', 'S = 2.5 (κ = 56.44)', 'S = 3.0 (κ = 222.15)'],
+          datasets: [
+            { label: 'GLM-UCB (ours)', data: [1400.27, 1943.23, 2323.06], borderColor: '#dc2626', backgroundColor: '#dc2626', tension: 0.15, borderWidth: 2.5 },
+            { label: 'GLOC (ours)', data: [384.68, 631.60, 1346.59], borderColor: '#ea580c', backgroundColor: '#ea580c', tension: 0.15, borderWidth: 2.5 },
+            { label: 'Private-GLM ε=4 (ours)', data: [673.96, 721.04, 744.05], borderColor: '#7c3aed', backgroundColor: '#7c3aed', borderDash: [6,3], tension: 0.15, borderWidth: 2.5 },
+            { label: 'Private-GLM ε=6 (ours)', data: [516.58, 546.97, 559.04], borderColor: '#2563eb', backgroundColor: '#2563eb', borderDash: [6,3], tension: 0.15, borderWidth: 2.5 },
+            { label: 'Private-GLM ε=8 (ours)', data: [425.53, 445.27, 452.60], borderColor: '#0891b2', backgroundColor: '#0891b2', borderDash: [6,3], tension: 0.15, borderWidth: 2.5 },
+            { label: 'RS-GLinUCB (ours)', data: [290.37, 170.40, 187.18], borderColor: '#16a34a', backgroundColor: '#16a34a', tension: 0.15, borderWidth: 2.5 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom' } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: 'Cumulative Regret at T = 5000 (lower is better)' } } }
+        }
+      },
+      s3: {
+        type: 'bar',
+        data: {
+          labels: ['Uniform-Random', 'GLM-UCB', 'GLOC', 'Private-GLM (ε=4)', 'Private-GLM (ε=6)', 'Private-GLM (ε=8)', 'RS-GLinUCB'],
+          datasets: [
+            { label: 'Paper Table 2', data: [2408.40, 2323.06, 1346.59, 744.35, 559.04, 452.60, 200.62], backgroundColor: 'rgba(148,163,184,0.7)' },
+            { label: 'Our 10-Trial Mean', data: [2408.40, 2323.06, 1346.59, 744.05, 559.04, 452.60, 187.18], backgroundColor: ['#64748b','#dc2626','#ea580c','#7c3aed','#2563eb','#0891b2','#16a34a'] }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom' } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: 'Cumulative Regret at κ = 222.15 (S = 3.0)' } } }
+        }
+      },
+      audit: {
+        type: 'bar',
+        data: {
+          labels: ['Private-GLM (ε=4)', 'Private-GLM (ε=6)', 'Private-GLM (ε=8)'],
+          datasets: [
+            { label: 'Stale upstream .txt (pre-fix tree bug)', data: [384.91, 296.41, 301.73], backgroundColor: '#94a3b8' },
+            { label: 'Paper Table 2 (post-fix d9c93e1)', data: [744.35, 559.04, 452.60], backgroundColor: '#2563eb' },
+            { label: 'Our 10-Trial Reproduction (d9c93e1)', data: [744.05, 559.04, 452.60], backgroundColor: '#0891b2' }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom' } },
+          scales: { y: { beginAtZero: true, title: { display: true, text: 'Cumulative Regret at S = 3.0 (κ = 222.15)' } } }
+        }
+      }
+    };
+
+    function showChart(key, btn) {
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      if (chart) chart.destroy();
+      chart = new Chart(ctx, configs[key]);
+    }
+    showChart('kappa');
+  </script>
+</body>
+</html>
